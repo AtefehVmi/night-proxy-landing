@@ -27,6 +27,8 @@ export default {
       },
       backgroundImage: {
         "diamond-gradient": "linear-gradient(to right, #FFFFFF, #FFFFFF00)",
+        "radial-gradient":
+          "radial-gradient(50% 50% at 50% 50%, rgba(9, 15, 36, 0) 0%, #090F24 100%)",
       },
       fontFamily: {
         montserrat: ["Montserrat", "sans-serif"],

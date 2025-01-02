@@ -11,10 +11,10 @@ import HouseIcon from "../../../public/img/icons/house-chimney-blank.svg";
 import SnapIcon from "../../../public/img/icons/snap.svg";
 import CodeImage from "../../../public/img/codeFrame.svg";
 
-import SurfRec1 from "../../../public/img/surf1.svg";
-import SurfRec2 from "../../../public/img/surf2.svg";
-import SurfRec3 from "../../../public/img/surf3.svg";
-import emptyRec from "../../../public/img/surf4.svg";
+import SurfRec1 from "../../../public/img/surf2.svg";
+import SurfRec2 from "../../../public/img/surf3.svg";
+import SurfRec3 from "../../../public/img/surf4.svg";
+import emptyRec from "../../../public/img/surf1.svg";
 import React from "react";
 
 interface WhyCoreProxyProps {
@@ -50,12 +50,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
               <Button variant={"secondary"}>Buy Now</Button>
             </div>
 
-            {/* <div
-          className="absolute top-[-172px] left-[263px] w-[694px] h-[694px] bg-gradient-to-b from-[#090F2400] to-[#090F24] rounded-full pointer-events-none"
-          style={{
-            filter: "blur(80px)",
-          }}
-        ></div> */}
+            <div className="absolute top-[-172px] left-[263px] w-[694px] h-[694px] bg-radial-gradient z-10"></div>
 
             <div className="absolute grid grid-cols-3 place-content-center gap-2 w-[649px] left-[301px] top-[47px]">
               <div className="bg-background2 rounded-xl border-[1px] border-[#FFFFFF1A] col-span-1"></div>
@@ -99,7 +94,9 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
             </div>
           </div>
 
-          <div className="rounded-3xl flex justify-between bg-background2 border-[1px] border-[#FFFFFF1A]">
+          <div className="relative rounded-3xl flex justify-between bg-background2 border-[1px] border-[#FFFFFF1A]">
+            <div className="absolute top-0 left-[375px] rounded-3xl w-[482px] h-[220px] bg-radial-gradient"></div>
+
             <div className="flex flex-col gap-1 pt-6 pl-6 whitespace-nowrap items-start">
               <div className="flex flex-col">
                 <div className="flex gap-2">
@@ -132,8 +129,10 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
           </div>
         </div>
 
-        <div className="flex flex-col gap-6">
+        <div className="relative flex flex-col gap-6">
           <div className="relative min-h-[204px] overflow-hidden rounded-3xl bg-background2 border-[1px] border-[#FFFFFF1A]">
+            <div className="absolute top-[96px] left-0 w-[424px] h-[108px] bg-radial-gradient z-10"></div>
+
             <div className="flex flex-col pt-6 pl-6">
               <div className="flex gap-2">
                 <Image src={HouseIcon} alt="icon" />

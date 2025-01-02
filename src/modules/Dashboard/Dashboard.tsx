@@ -20,7 +20,14 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
       </div>
 
       <div className="mt-[56px] grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="relative h-[442px] rounded-3xl bg-background2 border-[1px] border-borderColor10">
+        <div
+          className="relative h-[442px] rounded-3xl bg-background2 border-[1px] border-borderColor10"
+          style={{
+            backgroundImage: "url('/img/card1Ellipse.svg')",
+            backgroundPosition: "left top",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
           <div className="absolute left-8 top-[29px] flex flex-col">
             <p className="text-white font-montserrat font-semibold text-lg leading-[36px]">
               Dashboard Core Proxy
@@ -39,7 +46,14 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
           </div>
         </div>
 
-        <div className="rounded-3xl relative h-[442px] bg-background2 border-[1px] border-borderColor10">
+        <div
+          className="rounded-3xl relative h-[442px] bg-background2 border-[1px] border-borderColor10"
+          style={{
+            backgroundImage: "url('/img/card2Ellipse.svg')",
+            backgroundPosition: "left top",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
           <div className="absolute top-[29px] left-8 flex flex-col">
             <p className="text-white font-montserrat font-semibold text-lg leading-[36px]">
               Single page for every Proxy
