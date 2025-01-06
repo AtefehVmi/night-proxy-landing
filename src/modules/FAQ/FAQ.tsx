@@ -49,7 +49,7 @@ const FAQ: React.FC<FAQProps> = ({ className }) => {
 
   return (
     <div className={`${className}`}>
-      <div className="flex flex-col items-center justify-center gap-4 mx-[60px] lg:mx-[295px]">
+      <div className="flex flex-col items-center justify-center gap-4 xl:px-[295px]">
         <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-10 md:leading-[64px] whitespace-nowrap">
           Frequently Asked Questions
         </p>
@@ -58,7 +58,7 @@ const FAQ: React.FC<FAQProps> = ({ className }) => {
         </p>
       </div>
 
-      <div className="flex flex-col gap-3 md:gap-[30px] mt-8 md:mt-[56px]">
+      <div className="flex flex-col gap-3 md:gap-[30px] mt-8 md:mt-[56px] md:px-[60px] xl:px-[224px]">
         {cards}
       </div>
     </div>

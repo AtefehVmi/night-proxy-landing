@@ -24,46 +24,25 @@ const Landing = () => {
       }}
     >
       <Navbar className={"2xl:px-[300px]"} />
-      <Hero className={"mt-[60px] md:mt-[164px]"} />
-      <Statistics
-        className={
-          "mt-[60px] md:mt-[186px] mx-2 xl:mx-[172px] 2xl:mx-[412px] 3xl:mx-[620px]"
-        }
-      />
-      <IntroProxy
-        className={
-          "mt-[150px] md:mt-[220px] mx-2 xl:mx-[60px] 2xl:mx-[300px] 3xl:mx-[620px]"
-        }
-      />
-      <PricingProxy
-        className={
-          "mt-[170px] md:mt-[290px] mx-2 xl:mx-[60px] 2xl:mx-[300px] 3xl:mx-[620px]"
-        }
-      />
-      <WhyCoreProxy
-        className={
-          "mt-[150px] md:mt-[220px] mx-2 xl:mx-[60px] 2xl:mx-[300px] 3xl:mx-[620px]"
-        }
-      />
-      <Location
-        className={"mt-[220px] mx-2 xl:mx-[60px] 2xl:mx-[300px] 3xl:mx-[620px]"}
-      />
-      <Dashboard
-        className={
-          "mt-[150px] md:mt-[220px] mx-2 xl:mx-[60px] 2xl:mx-[300px] 3xl:mx-[620px]"
-        }
-      />
-      <Comment
-        className={
-          "mt-[150px] md:mt-[240px] mx-2 xl:mx-[60px] 2xl:mx-[300px] 3xl:mx-[620px]"
-        }
-      />
-      <FAQ
-        className={
-          "mt-[150px] md:mt-[200px] mx-2 xl:mx-[224px] 2xl:mx-[300px] 3xl:mx-[620px]"
-        }
-      />
-      <Footer className={"mt-[250px] md:mt-[254px] 2xl:px-[300px] pb-[58px]"} />
+      <div className={`container`}>
+        <Hero className={"mt-[60px] md:mt-[164px]"} />
+
+        <div className="mx-2 md:mx-20 xl:mx-[172px]">
+          <Statistics className={"mt-[60px] md:mt-[186px]"} />
+        </div>
+
+        <IntroProxy className={"mt-[150px] md:mt-[220px]"} />
+        <PricingProxy className={"mt-[170px] md:mt-[290px]"} />
+        <WhyCoreProxy className={"mt-[150px] md:mt-[220px]"} />
+        <Location className={"mt-[220px]"} />
+        <Dashboard className={"mt-[150px] md:mt-[220px]"} />
+        <Comment className={"mt-[150px] md:mt-[240px]"} />
+        <FAQ className={"mt-[150px] md:mt-[200px]"} />
+      </div>
+
+      <div className={`footer`}>
+        <Footer className={"mt-[250px] md:mt-[254px] pb-[58px]"} />
+      </div>
     </div>
   );
 };

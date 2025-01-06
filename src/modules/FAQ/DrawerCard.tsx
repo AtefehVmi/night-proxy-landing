@@ -33,7 +33,7 @@ const DrawerCard = ({
       >
         <div
           className={cn(
-            "rounded-[14px] flex flex-col cursor-pointer p-2 md:p-8 bg-background2"
+            "rounded-[14px] flex flex-col cursor-pointer p-4 md:p-8 bg-background2"
           )}
           onClick={onClick}
         >

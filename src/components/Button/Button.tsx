@@ -36,6 +36,7 @@ const Button: React.FC<ButtonProps> = ({
     case "primary":
       variantStyle = `${variantStyle} px-4 md:px-8 py-2 md:py-[10px] bg-primary font-semibold text-white`;
       break;
+
     case "filled":
       variantStyle = `rounded-md px-5 py-4 bg-primaryBlack text-white`;
       break;

@@ -31,39 +31,39 @@ const Location: React.FC<LocationProps> = ({ className }) => {
         <Image src={Vector} alt="map" />
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[227px] left-[511px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[227px] left-[511px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[338px] left-[739px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[338px] left-[739px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[486px] left-[396px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[486px] left-[396px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[398px] left-[618px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[398px] left-[618px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[442px] left-[740px] lg:left-[858px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[442px] left-[740px] lg:left-[858px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[353px] left-[750px] lg:left-[884px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[353px] left-[750px] lg:left-[884px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[516px] left-[700px] lg:left-[773px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[516px] left-[700px] lg:left-[773px]">
         .
       </div>
 
-      <div className="text-transparent hidden md:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[398px] left-[353px]">
+      <div className="text-transparent hidden lg:block h-[6px] w-[6px] bg-backgroundGrey rounded-full absolute top-[398px] left-[353px]">
         .
       </div>
 
-      <div className="absolute top-[100px] md:top-[207px] left-[10px] md:left-[196px]">
+      <div className="absolute top-[100px] md:top-[207px] left-[10px] md:left-[106px] xl:left-[196px]">
         <LocationCard
           title={"United State"}
           icon={<Image src={UsaIcon} alt="flag" />}
@@ -77,14 +77,14 @@ const Location: React.FC<LocationProps> = ({ className }) => {
         />
       </div>
 
-      <div className="absolute top-[120px] md:top-[154px] left-[200px] md:left-[570px] lg:left-[700px] xl:left-[927px]">
+      <div className="absolute top-[120px] md:top-[154px] left-[200px] md:left-[470px] lg:left-[700px] xl:left-[927px]">
         <LocationCard
           title={"Germany"}
           icon={<Image src={GermanyIcon} alt="flag" />}
         />
       </div>
 
-      <div className="absolute top-[180px] md:top-[313px] left-[230px] md:left-[630px] lg:left-[850px] xl:left-[1109px]">
+      <div className="absolute top-[180px] md:top-[313px] left-[230px] md:left-[560px] lg:left-[850px] xl:left-[1109px]">
         <LocationCard
           title={"Japan"}
           icon={<Image src={JapanIcon} alt="flag" />}
@@ -98,14 +98,14 @@ const Location: React.FC<LocationProps> = ({ className }) => {
         />
       </div>
 
-      <div className="absolute top-[220px] md:top-[474px] left-[210px] md:left-[570px] lg:left-[800px] xl:left-[1013px]">
+      <div className="absolute top-[220px] md:top-[474px] left-[210px] md:left-[520px] lg:left-[800px] xl:left-[1013px]">
         <LocationCard
           title={"England"}
           icon={<Image src={EnglandIcon} alt="flag" />}
         />
       </div>
 
-      <div className="absolute top-[250px] md:top-[578px] left-[190px] md:left-[550px] lg:left-[725px]">
+      <div className="absolute top-[250px] md:top-[578px] left-[190px] md:left-[500px] lg:left-[725px]">
         <LocationCard
           title={"Russia"}
           icon={<Image src={RussiaIcon} alt="flag" />}

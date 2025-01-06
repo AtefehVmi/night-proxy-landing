@@ -46,7 +46,7 @@ const PricingFilter = ({ pricingTabs, activeTab, onTabChange }: PropTypes) => {
   return (
     <>
       {/*pager*/}
-      <div className="flex gap-1 md:gap-[33px] whitespace-nowrap items-center justify-center xl:justify-around bg-background1 py-4 px-6 border-[1px] border-[#FFFFFF08] rounded-xl md:rounded-2xl mx-0 md:mx-[90px] lg:mx-[230px] xl:mx-[351.5px]">
+      <div className="flex gap-1 md:gap-[33px] whitespace-nowrap items-center justify-center xl:justify-around bg-background1 py-4 px-6 border-[1px] border-[#FFFFFF08] rounded-xl md:rounded-2xl md:mx-[90px] lg:mx-[230px] xl:mx-[351.5px]">
         {tabHeader.map((item) => {
           const isActive = item === activeTab;
           return (

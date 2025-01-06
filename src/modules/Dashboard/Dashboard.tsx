@@ -41,7 +41,7 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
             <Image
               src={DashboardImage}
               alt="image"
-              className="rounded-b-3xl xl:rounded-br-3xl"
+              className="h-[200px] md:h-full md:w-full rounded-b-3xl xl:rounded-br-3xl"
             />
           </div>
         </div>
@@ -67,7 +67,7 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
             <Image
               src={ResidentialImage}
               alt="image"
-              className="rounded-b-3xl xl:rounded-br-3xl"
+              className="h-[200px] md:h-full md:w-full rounded-b-3xl xl:rounded-br-3xl"
             />
           </div>
         </div>

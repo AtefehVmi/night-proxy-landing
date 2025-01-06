@@ -93,7 +93,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
 
   return (
     <div className={`${className} flex flex-col gap-8 md:gap-[56px]`}>
-      <div className="flex flex-col items-center justify-center gap-4 lg:mx-[295px]">
+      <div className="flex flex-col items-center justify-center gap-4 lg:px-[295px]">
         <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-5 md:leading-[64px]">
           Pricing Packages
         </p>

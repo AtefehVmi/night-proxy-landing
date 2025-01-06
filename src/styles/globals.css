@@ -78,3 +78,41 @@
   font-display: swap;
   font-style: normal;
 }
+
+.footer {
+  max-width: 1321px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 1535px) {
+  .container {
+    max-width: 90%;
+  }
+}
+@media (max-width: 1280px) {
+  .container {
+    max-width: 90%;
+  }
+}
+@media (max-width: 1024px) {
+  .container {
+    max-width: 90%;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    max-width: 70%;
+  }
+}
+@media (max-width: 640px) {
+  .container {
+    max-width: 98%;
+  }
+}

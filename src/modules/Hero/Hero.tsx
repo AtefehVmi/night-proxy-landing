@@ -27,7 +27,7 @@ const Hero: React.FC<HeroProps> = ({ className }) => {
             </h2>
           </div>
         </div>
-        <p className="font-montserrat text-xs text-center md:text-base lg:text-lg leading-[36px] font-light text-heroText mt-4">
+        <p className="font-montserrat text-xs text-center md:text-base lg:text-lg leading-5 md:leading-[36px] font-light text-heroText mt-4">
           Focusing on freedom of browsing and identity protection
         </p>
       </div>
