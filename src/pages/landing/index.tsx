@@ -27,7 +27,7 @@ const Landing = () => {
       <Hero className={"mt-[60px] md:mt-[164px]"} />
       <Statistics
         className={
-          "mt-[60px] md:mt-[186px] mx-2 xl:mx-[172px] 2xl:mx-[440px] 3xl:mx-[620px]"
+          "mt-[60px] md:mt-[186px] mx-2 xl:mx-[172px] 2xl:mx-[412px] 3xl:mx-[620px]"
         }
       />
       <IntroProxy
