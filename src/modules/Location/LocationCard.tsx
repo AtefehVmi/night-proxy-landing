@@ -10,15 +10,15 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
   const { icon, title } = props;
   return (
     <Card>
-      <header className="flex items-start gap-3">
+      <header className="flex items-start gap-1 md:gap-3">
         {icon && (
-          <div className="flex items-center justify-center">
+          <div className="flex h-4 w-4 md:h-8 md:w-8 items-center justify-center">
             {React.cloneElement(icon, {
-              className: "h-8 w-8",
+              className: "h-4 w-4 md:h-8 md:w-8",
             })}
           </div>
         )}
-        <p className="text-white font-semibold font-montserrat text-lg leading-[36px]">
+        <p className="text-white whitespace-nowrap font-semibold font-montserrat text-xs md:text-lg leading-3 md:leading-[36px]">
           {title}
         </p>
       </header>

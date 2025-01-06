@@ -1,6 +1,5 @@
 import React from "react";
 import InputFiled from "../InputFiled/InputFiled";
-import Image from "next/image";
 
 import Facebook from "../../../public/img/facebook-black.svg";
 import Twitter from "../../../public/img/twitter-black.svg";
@@ -17,8 +16,8 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
     <footer className={`${className}`}>
       <div>
         <div className="rounded-[10px] bg-background1 border-[1px] border-borderColor10">
-          <div className="flex justify-between items-center px-9 py-16">
-            <p className="text-white font-montserrat font-semibold text-2xl leading-[48px]">
+          <div className="flex flex-col md:flex-row justify-between gap-4 md:gap-0 items-center px-4 lg:px-9 py-8 lg:py-16">
+            <p className="text-white font-montserrat whitespace-nowrap font-semibold text-sm md:text-lg lg:text-2xl leading-7 md:leading-[48px]">
               Subscribe Newsletters
             </p>
 
@@ -28,9 +27,10 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
             />
           </div>
         </div>
-        <div className="mt-[38px] flex flex-col gap-[58px]">
-          <div className="flex items-center justify-between">
-            <div className="flex gap-[76px]">
+
+        <div className="mt-[38px] flex flex-col gap-8 md:gap-[58px]">
+          <div className="flex flex-col gap-3 md:gap-0 md:flex-row items-center justify-between">
+            <div className="flex gap-3 md:gap-[50px] lg:gap-[76px]">
               <p className="text-bodyGray font-montserrat font-semibold text-sm leading-[28px]">
                 Products
               </p>
@@ -44,26 +44,26 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
                 Blog
               </p>
             </div>
-            <div className="flex gap-10">
-              <Image src={Facebook} alt="facebook" />
-              <Image src={Twitter} alt="twitter" />
-              <Image src={Vimeo} alt="vimeo" />
-              <Image src={Youtube} alt="youtube" />
+            <div className="flex gap-7 lg:gap-10">
+              <Facebook />
+              <Twitter />
+              <Vimeo />
+              <Youtube />
             </div>
           </div>
           <div className="text-transparent bg-background400 h-[1px] w-full">
             -
           </div>
-          <div className="flex justify-between items-center">
-            <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-sm leading-[28px]">
+          <div className="flex justify-between items-center gap-4 md:gap-0">
+            <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
               © 2019 Lift Media. All rights reserved.
             </p>
-            <Image src={Logo} alt="logo" />
-            <div className="flex gap-8">
-              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-sm leading-[28px]">
+            <Logo />
+            <div className="flex gap-[6px] md:gap-4 lg:gap-8">
+              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
                 Terms of Service
               </p>
-              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-sm leading-[28px]">
+              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
                 Privacy Policy
               </p>
             </div>

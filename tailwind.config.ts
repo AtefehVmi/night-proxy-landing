@@ -24,15 +24,29 @@ export default {
         borderColor3: "#FFFFFF08",
         borderColor10: "#FFFFFF1A",
         background200: "#404556",
+        accentMain: "#F90044",
+        textHero: "#FFFFFF7A",
       },
       backgroundImage: {
         "diamond-gradient": "linear-gradient(to right, #FFFFFF, #FFFFFF00)",
         "radial-gradient":
           "radial-gradient(50% 50% at 50% 50%, rgba(9, 15, 36, 0) 0%, #090F24 100%)",
+        "second-radial-gradient":
+          "radial-gradient( rgba(0, 82, 242, 0.15) 0%, rgba(0, 0, 0, 0), rgba(45, 46, 50, 0) 100%)",
+        "linear-gradient":
+          "linear-gradient(0deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.03)),linear-gradient(-236.21deg, #0052F2 3.88%, rgba(255, 255, 255, 0) 34.67%, rgba(255, 255, 255, 0) 34.67%)",
+      },
+      boxShadow: {
+        "range-thumb": "0px 4px 16px 0px #10182824",
+        "shadow-glow": "0px 0px 5px #FFFFFF, 0px 0px 25px #FFFFFF7A",
       },
       fontFamily: {
         montserrat: ["Montserrat", "sans-serif"],
       },
+      backdropBlur: {
+        "32": "32px",
+      },
+      screens: { "3xl": "1921px" },
     },
   },
 

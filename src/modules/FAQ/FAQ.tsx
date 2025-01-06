@@ -49,16 +49,18 @@ const FAQ: React.FC<FAQProps> = ({ className }) => {
 
   return (
     <div className={`${className}`}>
-      <div className="flex flex-col items-center justify-center gap-4 mx-[295px]">
-        <p className="text-white font-montserrat font-semibold text-[32px] leading-[64px] whitespace-nowrap">
+      <div className="flex flex-col items-center justify-center gap-4 mx-[60px] lg:mx-[295px]">
+        <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-10 md:leading-[64px] whitespace-nowrap">
           Frequently Asked Questions
         </p>
-        <p className="font-montserrat text-bodyGray font-normal text-base leading-[32px]">
+        <p className="font-montserrat whitespace-nowrap text-bodyGray font-normal text-xs md:text-sm lg:text-base leading-[32px]">
           Choose your suitable plan and start your journey
         </p>
       </div>
 
-      <div className="flex flex-col gap-[30px] mt-[56px]">{cards}</div>
+      <div className="flex flex-col gap-3 md:gap-[30px] mt-8 md:mt-[56px]">
+        {cards}
+      </div>
     </div>
   );
 };

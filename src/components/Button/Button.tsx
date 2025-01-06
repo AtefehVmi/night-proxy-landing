@@ -30,11 +30,11 @@ const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyle =
-    "flex align-middle gap-1 items-center font-montserrat justify-center text-[14px] leading-[28px]";
+    "flex align-middle gap-1 items-center font-montserrat justify-center text-xs md:text-[14px] leading-[28px]";
   let variantStyle = `rounded-[6px]`;
   switch (variant) {
     case "primary":
-      variantStyle = `${variantStyle} px-8 py-[10px] bg-primary font-semibold text-white`;
+      variantStyle = `${variantStyle} px-4 md:px-8 py-2 md:py-[10px] bg-primary font-semibold text-white`;
       break;
     case "filled":
       variantStyle = `rounded-md px-5 py-4 bg-primaryBlack text-white`;
@@ -46,7 +46,7 @@ const Button: React.FC<ButtonProps> = ({
       variantStyle = `${variantStyle} hover:bg-primary px-8 py-[10px] text-white font-semibold`;
       break;
     case "primarySmall":
-      variantStyle = `rounded-[12px] p-2 bg-primary font-semibold text-white`;
+      variantStyle = `rounded-[12px] p-1 md:p-2 bg-primary font-semibold text-white`;
       break;
     default:
       variantStyle = `${variantStyle} px-4 py-2 bg-gray-200 text-black`; // Default style
