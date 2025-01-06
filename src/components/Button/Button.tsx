@@ -30,7 +30,7 @@ const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyle =
-    "flex align-middle gap-1 items-center font-montserrat justify-center text-xs md:text-[14px] leading-[28px]";
+    "flex align-middle gap-1 items-center font-montserrat justify-center text-[14px] leading-[28px]";
   let variantStyle = `rounded-[6px]`;
   switch (variant) {
     case "primary":
