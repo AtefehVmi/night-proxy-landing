@@ -1,6 +1,4 @@
 import ProxyCard from "./ProxyCard";
-import ArchiveIcon from "public/img/icons/archive.svg";
-import DatabaseIcon from "public/img/icons/database.svg";
 import HomeIcon from "public/img/icons/home-location-alt.svg";
 import MarkerTimeIcon from "public/img/icons/marker-time.svg";
 import MobileIcon from "public/img/icons/mobile-button.svg";

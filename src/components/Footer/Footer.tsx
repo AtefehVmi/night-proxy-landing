@@ -1,11 +1,10 @@
 import React from "react";
-import InputFiled from "../InputFiled/InputFiled";
 
-import Facebook from "../../../public/img/facebook-black.svg";
-import Twitter from "../../../public/img/twitter-black.svg";
-import Vimeo from "../../../public/img/vimeo-black.svg";
-import Youtube from "../../../public/img/youtube-black.svg";
-import Logo from "../../../public/img/logo/logo.svg";
+import Facebook from "public/img/facebook-black.svg";
+import Twitter from "public/img/twitter-black.svg";
+import Vimeo from "public/img/vimeo-black.svg";
+import Youtube from "public/img/youtube-black.svg";
+import Logo from "public/img/logo/logo.svg";
 
 interface FooterProps {
   className?: string;
