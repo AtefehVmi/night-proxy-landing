@@ -1,22 +1,23 @@
 import Image from "next/image";
-import ModelCubeIcon from "../../../public/img/icons/model-cube.svg";
+import ModelCubeIcon from "public/img/icons/model-cube.svg";
 import Button from "../../components/Button/Button";
 import WhyCoreCard from "./WhyCoreCard";
-import ArchiveIcon from "../../../public/img/icons/archive.svg";
-import HomeIcon from "../../../public/img/icons/home-location-alt.svg";
-import MarkerTimeIcon from "../../../public/img/icons/marker-time.svg";
-import MobileIcon from "../../../public/img/icons/mobile-button.svg";
-import ServerIcon from "../../../public/img/icons/server-path.svg";
-import HouseIcon from "../../../public/img/icons/house-chimney-blank.svg";
-import SnapIcon from "../../../public/img/icons/snap.svg";
-import CodeImage from "../../../public/img/codeFrame.svg?url";
-import ShieldCheckIcon from "../../../public/img/icons/shield-check.svg";
+import ArchiveIcon from "public/img/icons/archive.svg";
+import HomeIcon from "public/img/icons/home-location-alt.svg";
+import MarkerTimeIcon from "public/img/icons/marker-time.svg";
+import MobileIcon from "public/img/icons/mobile-button.svg";
+import ServerIcon from "public/img/icons/server-path.svg";
+import HouseIcon from "public/img/icons/house-chimney-blank.svg";
+import SnapIcon from "public/img/icons/snap.svg";
+import CodeImage from "public/img/codeFrame.svg?url";
+import ShieldCheckIcon from "public/img/icons/shield-check.svg";
 
-import SurfRec1 from "../../../public/img/surf2.svg?url";
-import SurfRec2 from "../../../public/img/surf3.svg?url";
-import SurfRec3 from "../../../public/img/surf4.svg?url";
-import emptyRec from "../../../public/img/surf1.svg?url";
+import SurfRec1 from "public/img/surf2.svg?url";
+import SurfRec2 from "public/img/surf3.svg?url";
+import SurfRec3 from "public/img/surf4.svg?url";
+import emptyRec from "public/img/surf1.svg?url";
 import React from "react";
+import Link from "next/link";
 
 interface WhyCoreProxyProps {
   className?: string;
@@ -30,7 +31,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
           Why Choose CoreProxy?
         </p>
         <p className="font-montserrat text-bodyGray font-normal text-xs md:text-sm lg:text-base leading-[32px]">
-          Choose your suitable plan and start your journey
+          Affordable, reliable, and fast proxy provider
         </p>
       </div>
 
@@ -49,43 +50,45 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
                 <div className="flex items-center justify-start gap-2">
                   <ModelCubeIcon />
                   <p className="font-montserrat font-normal text-xs md:text-sm leading-[28px] text-primary">
-                    Easy to choose proxy
+                    6 Proxy Types
                   </p>
                 </div>
                 <p className="text-white font-montserrat font-semibold text-sm md:text-xl xl:text-2xl leading-7 md:leading-[48px]">
-                  High variety Proxy
+                  Variety of Proxies
                 </p>
               </div>
-              <Button variant={"secondary"}>Buy Now</Button>
+              <Link href={"https://dashboard.coreproxy.io"}>
+                <Button variant={"secondary"}>Buy Now</Button>
+              </Link>
             </div>
 
             <div className="absolute hidden md:block top-[-172px] left-[263px] w-[694px] h-[694px] bg-radial-gradient z-10"></div>
 
             <div className="absolute hidden md:grid grid-cols-3 place-content-center gap-2 w-[649px] left-[301px] top-[47px]">
               <div className="bg-background2 rounded-xl border-[1px] border-[#FFFFFF1A] col-span-1"></div>
-              <WhyCoreCard title="Rotating Data Center" icon={<ArchiveIcon />}>
-                Lorem ipsum dolor sit amet,
+              <WhyCoreCard title="Rotating Datacenter" icon={<ArchiveIcon />}>
+                Datacenter proxies, but rotating
               </WhyCoreCard>
               <div className="bg-background2 rounded-xl border-[1px] border-[#FFFFFF1A] col-span-1"></div>
 
               <WhyCoreCard title="Rotating Residential" icon={<HomeIcon />}>
-                Lorem ipsum dolor sit amet,
+                120M+ high quality IP pool
               </WhyCoreCard>
 
               <WhyCoreCard
                 title="Unlimited Residential"
                 icon={<MarkerTimeIcon />}
               >
-                Lorem ipsum dolor sit amet,
+                Use without limits
               </WhyCoreCard>
 
               <WhyCoreCard title="LTE Mobile" icon={<MobileIcon />}>
-                Lorem ipsum dolor sit amet,
+                Millions of real mobile IPs
               </WhyCoreCard>
 
               <div className="bg-background2 rounded-xl border-[1px] border-[#FFFFFF1A] col-span-1"></div>
-              <WhyCoreCard title="Static Data Center" icon={<ServerIcon />}>
-                Lorem ipsum dolor sit amet,
+              <WhyCoreCard title="Static Datacenter" icon={<ServerIcon />}>
+                High speeds, unlimited traffic
               </WhyCoreCard>
               <div className="bg-background2 rounded-xl border-[1px] border-[#FFFFFF1A] col-span-1"></div>
             </div>
@@ -99,14 +102,16 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
                 <div className="flex items-center justify-start gap-2">
                   <ShieldCheckIcon />
                   <p className="font-montserrat font-normal text-xs md:text-sm leading-[28px] text-primary">
-                    Surf in internet
+                    Easy Purchase
                   </p>
                 </div>
                 <p className="text-white whitespace-break-spaces font-montserrat font-semibold text-sm md:text-xl xl:text-2xl leading-7 md:leading-[48px]">
-                  Safe . cheap . reliable
+                  Pay With Multiple Cryptocurrencies
                 </p>
               </div>
-              <Button variant={"secondary"}>Go to Dashboard</Button>
+              <Link href={"https://dashboard.coreproxy.io"}>
+                <Button variant={"secondary"}>Go to Dashboard</Button>
+              </Link>
             </div>
 
             <div className="md:flex hidden flex-col py-4 pr-4 gap-3 overflow-hidden">
@@ -134,11 +139,11 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
               <div className="flex items-center justify-start gap-2">
                 <HouseIcon />
                 <p className="font-montserrat font-normal text-xs md:text-sm leading-[28px] text-primary">
-                  many cities
+                  A lot of locations
                 </p>
               </div>
               <p className="text-white whitespace-break-spaces font-montserrat font-semibold text-sm md:text-xl xl:text-2xl leading-7 md:leading-[48px]">
-                More Than 100 Countries
+                More Than 195 Countries
               </p>
             </div>
 
@@ -152,7 +157,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
                 <span className="h-1 w-1 rounded-full bg-backgroundGrey text-transparent">
                   .
                 </span>
-                <p>Spanish</p>
+                <p>Spain</p>
                 <span className="h-1 w-1 rounded-full bg-backgroundGrey text-transparent">
                   .
                 </span>
@@ -204,11 +209,11 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
               <div className="flex items-center justify-start gap-2">
                 <SnapIcon />
                 <p className="font-montserrat font-normal text-xs md:text-sm leading-[28px] text-primary">
-                  Easy to use proxy
+                  Easy to Use Dashboard
                 </p>
               </div>
               <p className="text-white font-montserrat font-semibold text-sm md:text-xl xl:text-2xl leading-7 md:leading-[48px]">
-                Build Proxy Yourself
+                Configure Proxies With Ease
               </p>
 
               <Button variant={"secondary"}>Read the docs</Button>

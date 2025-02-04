@@ -1,15 +1,17 @@
 import React from "react";
 import Card from "./Card";
 import ArrowRightIcon from "../../../public/img/icons/arrow-small-right.svg";
+import Link from "next/link";
 
 export interface ProxyCardsProps {
   icon?: React.ReactElement<{ className?: string }>;
   title?: string;
   children?: React.ReactNode;
+  subtitle?: string;
 }
 
 const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
-  const { icon, title, children } = props;
+  const { icon, subtitle, title, children } = props;
   return (
     <Card className="overflow-hidden relative">
       <header className="flex items-center gap-3">
@@ -27,7 +29,7 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
             {title}
           </p>
           <p className="text-bodyGray text-xs md:text-sm leading-5 md:leading-[28px] font-montserrat font-normal mt-[-2px]">
-            Proxy
+            {subtitle}
           </p>
         </div>
       </header>
@@ -35,9 +37,11 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
         {children}
       </main>
       <div className="flex gap-2 items-center cursor-pointer">
-        <p className="text-white text-[11px] md:text-[13px] font-montserrat font-semibold leading-[26px]">
-          Buy Now
-        </p>
+        <Link href={"https://dashboard.coreproxy.io"}>
+          <p className="text-white text-[11px] md:text-[13px] font-montserrat font-semibold leading-[26px]">
+            Buy Now
+          </p>
+        </Link>
         <ArrowRightIcon />
       </div>
     </Card>

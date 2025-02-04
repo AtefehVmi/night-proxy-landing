@@ -20,10 +20,10 @@ const Location: React.FC<LocationProps> = ({ className }) => {
     <div className={`${className} relative`}>
       <div className="flex flex-col items-center justify-center gap-4 lg:mx-[295px]">
         <p className="text-white font-montserrat whitespace-nowrap font-semibold text-sm md:text-[25px] lg:text-[32px] leading-5 md:leading-[64px]">
-          Countries Available For Residential Proxies
+          195+ Countries Available For Residential Proxies
         </p>
         <p className="font-montserrat text-bodyGray font-normal text-xs md:text-sm lg:text-base leading-[32px]">
-          Choose your suitable plan and start your journey
+          Never run out of IPs or countries
         </p>
       </div>
 

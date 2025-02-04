@@ -12,10 +12,10 @@ const Statistics: React.FC<StatisticsProps> = ({ className }) => {
       <div className="py-3 md:py-[30px] lg:py-[62px] flex gap-3 md:gap-10 lg:gap-[90px] items-center justify-center">
         <div className="flex flex-col items-center">
           <p className="font-montserrat text-sm md:text-[32px] leading-6 md:leading-[64px] text-white font-semibold">
-            +6
+            6
           </p>
           <span className="font-montserrat text-xs md:text-lg leading-[32px] font-normal text-bodyGray">
-            Proxies
+            Products
           </span>
         </div>
 
@@ -51,7 +51,7 @@ const Statistics: React.FC<StatisticsProps> = ({ className }) => {
 
         <div className="flex flex-col items-center">
           <p className="font-montserrat text-sm md:text-[32px] leading-6 md:leading-[64px] text-white font-semibold">
-            +6M
+            +120M
           </p>
           <span className="font-montserrat overflow-visible text-xs md:text-lg leading-[32px] font-normal text-bodyGray whitespace-nowrap">
             IP Addresses

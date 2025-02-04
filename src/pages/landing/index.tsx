@@ -26,11 +26,9 @@ const Landing = () => {
       <Navbar className={"2xl:px-[300px]"} />
       <div className={`container`}>
         <Hero className={"mt-[60px] md:mt-[164px]"} />
-
         <div className="mx-2 md:mx-20 xl:mx-[172px]">
           <Statistics className={"mt-[60px] md:mt-[186px]"} />
         </div>
-
         <IntroProxy className={"mt-[150px] md:mt-[220px]"} />
         <PricingProxy className={"mt-[170px] md:mt-[290px]"} />
         <WhyCoreProxy className={"mt-[150px] md:mt-[220px]"} />

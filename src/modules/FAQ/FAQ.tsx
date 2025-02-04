@@ -7,20 +7,20 @@ interface FAQProps {
 
 const FAQ_DATA = [
   {
-    heading: "What is Webflow and why is it the best website builder?",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    heading: "What types of proxies do you offer?",
+    text: "We currently offer Rotating & Static & Unlimited Residential, Rotating & Static Datacenter, Mobile LTE.",
   },
   {
-    heading: "What is your favorite template from BRIX Templates?",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    heading: "What payment methods do you accept?",
+    text: "We currently accept numerous cryptocurrencies.",
   },
   {
-    heading: "How do you clone a Webflow Template from the Showcase?",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    heading: "Do you have any websites blocked?",
+    text: "Only our rotating residential proxies have some websites like paypal & hotmail blocked.",
   },
   {
-    heading: "Why is BRIX Templates the best Webflow agency out there?",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    heading: "How can I contact support?",
+    text: "You can contact support through our telegram or discord.",
   },
 ];
 

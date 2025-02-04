@@ -15,19 +15,6 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
   return (
     <footer className={`${className}`}>
       <div>
-        <div className="rounded-[10px] bg-background1 border-[1px] border-borderColor10">
-          <div className="flex flex-col md:flex-row justify-between gap-4 md:gap-0 items-center px-4 lg:px-9 py-8 lg:py-16">
-            <p className="text-white font-montserrat whitespace-nowrap font-semibold text-sm md:text-lg lg:text-2xl leading-7 md:leading-[48px]">
-              Subscribe Newsletters
-            </p>
-
-            <InputFiled
-              placeholder={"Enter your email"}
-              buttonText={"Subscribe Now"}
-            />
-          </div>
-        </div>
-
         <div className="mt-[38px] flex flex-col gap-8 md:gap-[58px]">
           <div className="flex flex-col gap-3 md:gap-0 md:flex-row items-center justify-between">
             <div className="flex gap-3 md:gap-[50px] lg:gap-[76px]">
@@ -56,7 +43,7 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
           </div>
           <div className="flex justify-between items-center gap-4 md:gap-0">
             <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
-              © 2019 Lift Media. All rights reserved.
+              © 2025 CoreProxy. All rights reserved.
             </p>
             <Logo />
             <div className="flex gap-[6px] md:gap-4 lg:gap-8">

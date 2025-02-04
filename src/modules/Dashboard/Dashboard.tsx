@@ -12,10 +12,10 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
     <div className={`${className}`}>
       <div className="flex flex-col whitespace-nowrap items-center justify-center gap-4 md:mx-[295px]">
         <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-10 text-center md:leading-[64px] whitespace-break-spaces md:whitespace-nowrap">
-          Intuitive Dashboard for Effortless Proxy Management
+          Easy to Use Dashboard for All Your Needs
         </p>
         <p className="font-montserrat text-bodyGray font-normal text-xs md:text-sm lg:text-base leading-[32px]">
-          Choose your suitable plan and start your journey
+          We cover all kinds of needs you might have
         </p>
       </div>
 
@@ -30,10 +30,10 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
         >
           <div className="absolute left-8 top-[29px] flex flex-col">
             <p className="text-white font-montserrat font-semibold text-sm md:text-lg leading-5 md:leading-[36px]">
-              Dashboard Core Proxy
+              View All The Statistics
             </p>
             <p className="text-bodyGray font-montserrat font-normal text-xs md:text-sm leading-[28px]">
-              Proxy
+              of your account
             </p>
           </div>
 
@@ -41,7 +41,8 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
             <Image
               src={DashboardImage}
               alt="image"
-              className="h-[200px] md:h-full md:w-full rounded-b-3xl xl:rounded-br-3xl"
+              quality={100}
+              className="md:h-full md:w-full rounded-b-3xl xl:rounded-br-3xl"
             />
           </div>
         </div>
@@ -56,10 +57,10 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
         >
           <div className="absolute top-[29px] left-8 flex flex-col">
             <p className="text-white font-montserrat font-semibold text-sm md:text-lg leading-5 md:leading-[36px]">
-              Single page fpr every Proxy
+              Quickly Generate or Configure
             </p>
             <p className="text-bodyGray font-montserrat font-normal text-xs md:text-sm leading-[28px]">
-              Proxy
+              Your Proxies
             </p>
           </div>
 
@@ -67,7 +68,7 @@ const Dashboard: React.FC<DashboardProps> = ({ className }) => {
             <Image
               src={ResidentialImage}
               alt="image"
-              className="h-[200px] md:h-full md:w-full rounded-b-3xl xl:rounded-br-3xl"
+              className="md:h-full md:w-full rounded-b-3xl xl:rounded-br-3xl"
             />
           </div>
         </div>

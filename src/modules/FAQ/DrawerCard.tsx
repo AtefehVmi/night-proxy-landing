@@ -55,12 +55,12 @@ const DrawerCard = ({
             )}
           </h4>
           <motion.p
-            className={`text-xs md:text-sm lg:text-base font-normal max-w-[600px] lg:max-w-[715px] leading-5 md:leading-[32px] font-montserrat text-bodyGray mt-[5px]`}
+            className={`text-xs md:text-sm lg:text-base font-normal leading-5 md:leading-[32px] font-montserrat text-bodyGray mt-[5px]`}
             animate={
               isOpen
                 ? {
                     height: "100%",
-                    overflow: "auto",
+                    overflow: "hidden",
                   }
                 : {
                     height: "1px",
