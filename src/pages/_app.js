@@ -22,6 +22,20 @@ export default function App({ Component, pageProps }) {
           content="130M+ IPs across 195+ Countries with 6 different types of proxies to cover all your needs. Scrape away without restrictions."
         />
         <meta name="theme-color" content="#0052F2" />
+        <link
+          rel="icon"
+          type="image/png"
+          href="/favicon-96x96.png"
+          sizes="96x96"
+        />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link
+          rel="apple-touch-icon"
+          sizes="180x180"
+          href="/apple-touch-icon.png"
+        />
+        <link rel="manifest" href="/site.webmanifest" />
       </Head>
       <ScreenProvider>{getLayout(<Component {...pageProps} />)}</ScreenProvider>
     </main>
