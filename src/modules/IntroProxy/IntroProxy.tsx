@@ -10,7 +10,10 @@ interface IntroProxyProps {
 }
 const IntroProxy: React.FC<IntroProxyProps> = ({ className }) => {
   return (
-    <div className={`${className} flex flex-col gap-8 md:gap-[56px]`}>
+    <div
+      className={`${className} flex flex-col gap-8 md:gap-[56px]`}
+      id="products"
+    >
       <div className="flex flex-col items-center justify-center gap-4 px-10 md:px-16 lg:px-[295px]">
         <p className="text-white whitespace-nowrap font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-[64px]">
           A proxy for all your needs

@@ -4,6 +4,7 @@ import Image from "next/image";
 import React from "react";
 import { cn } from "@/utils/cn";
 import Button from "../Button/Button";
+import Link from "next/link";
 
 interface HamburgerMenuProps {
   setCloseMenu?: () => void;
@@ -52,12 +53,16 @@ const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
         </ul>
       </div>
       <div className="flex flex-col items-center gap-3">
-        <Button className="w-full" variant="tertiary">
-          Login
-        </Button>
-        <Button variant="primary" className="w-full">
-          Buy Now
-        </Button>
+        <Link href={"https://dashboard.coreproxy.io"} className="w-full">
+          <Button className="w-full" variant="tertiary">
+            Login
+          </Button>
+        </Link>
+        <Link href={"https://dashboard.coreproxy.io"} className="w-full">
+          <Button variant="primary" className="w-full">
+            Buy Now
+          </Button>
+        </Link>
       </div>
     </div>
   );

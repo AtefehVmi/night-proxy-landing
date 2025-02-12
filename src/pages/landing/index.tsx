@@ -6,7 +6,6 @@ import PricingProxy from "../../modules/PricingProxy/PricingProxy";
 import WhyCoreProxy from "../../modules/WhyCoreProxy/WhyCoreProxy";
 import Location from "../../modules/Location/Location";
 import Dashboard from "../../modules/Dashboard/Dashboard";
-import Comment from "../../modules/Comment/Comment";
 import FAQ from "../../modules/FAQ/FAQ";
 import Footer from "../../components/Footer/Footer";
 
@@ -34,7 +33,6 @@ const Landing = () => {
         <WhyCoreProxy className={"mt-[150px] md:mt-[220px]"} />
         <Location className={"mt-[220px]"} />
         <Dashboard className={"mt-[150px] md:mt-[220px]"} />
-        <Comment className={"mt-[150px] md:mt-[240px]"} />
         <FAQ className={"mt-[150px] md:mt-[200px]"} />
       </div>
 

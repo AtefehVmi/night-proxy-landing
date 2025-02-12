@@ -4,7 +4,9 @@ import Facebook from "public/img/facebook-black.svg";
 import Twitter from "public/img/twitter-black.svg";
 import Vimeo from "public/img/vimeo-black.svg";
 import Youtube from "public/img/youtube-black.svg";
-import Logo from "public/img/logo/logo.svg";
+import FullLogo from "public/img/logo/logo_full.png";
+import Link from "next/link";
+import Image from "next/image";
 
 interface FooterProps {
   className?: string;
@@ -16,19 +18,10 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
       <div>
         <div className="mt-[38px] flex flex-col gap-8 md:gap-[58px]">
           <div className="flex flex-col gap-3 md:gap-0 md:flex-row items-center justify-between">
-            <div className="flex gap-3 md:gap-[50px] lg:gap-[76px]">
-              <p className="text-bodyGray font-montserrat font-semibold text-sm leading-[28px]">
-                Products
-              </p>
-              <p className="text-bodyGray font-montserrat font-semibold text-sm leading-[28px]">
-                FAQ
-              </p>
-              <p className="text-bodyGray font-montserrat font-semibold text-sm leading-[28px]">
-                Pricing
-              </p>
-              <p className="text-bodyGray font-montserrat font-semibold text-sm leading-[28px]">
-                Blog
-              </p>
+            <div className="flex gap-3 md:gap-[50px] lg:gap-[76px] text-bodyGray font-montserrat font-semibold text-sm leading-[28px]">
+              <Link href={"#products"}>Products</Link>
+              <Link href={"#faq"}>FAQ</Link>
+              <Link href={"#pricing"}>Pricing</Link>
             </div>
             <div className="flex gap-7 lg:gap-10">
               <Facebook />
@@ -40,11 +33,11 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
           <div className="text-transparent bg-background400 h-[1px] w-full">
             -
           </div>
-          <div className="flex justify-between items-center gap-4 md:gap-0">
+          <div className="flex flex-col lg:flex-row justify-between items-center gap-4 md:gap-0">
             <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
               © 2025 CoreProxy. All rights reserved.
             </p>
-            <Logo />
+            <Image src={FullLogo} width={187} quality={95} alt="CoreProxy" />
             <div className="flex gap-[6px] md:gap-4 lg:gap-8">
               <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
                 Terms of Service

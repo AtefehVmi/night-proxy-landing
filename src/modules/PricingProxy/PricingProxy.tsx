@@ -11,14 +11,18 @@ import Button from "../../components/Button/Button";
 import { useState } from "react";
 import PricingFilter from "./PricingFilter";
 import { Range } from "react-range";
+import useFetch from "@/hooks/useFetch";
+import { getPricings } from "@/services/Api";
+import Link from "next/link";
 
 interface PricingProxyProps {
   className?: string;
 }
 
 const pricingTabs = {
-  tab1: {
+  residential: {
     label: "Residential",
+    key: "residential",
     icon: <HomeIcon fill="#FFFFFFC7" width={18} height={18} />,
     plan: {
       feature: [
@@ -31,12 +35,11 @@ const pricingTabs = {
         "Dedicated",
         "API access",
       ],
-      price1GB: 9.87,
-      price13GB: 200.87,
     },
   },
-  tab2: {
-    label: "Data Center",
+  datacenter: {
+    label: "Datacenter",
+    key: "datacenter",
     icon: <DatabaseIcon fill="#FFFFFFC7" width={18} height={18} />,
     plan: {
       feature: [
@@ -49,12 +52,11 @@ const pricingTabs = {
         "Dedicated",
         "API access",
       ],
-      price1GB: 9.87,
-      price13GB: 200.87,
     },
   },
-  tab3: {
+  mobile: {
     label: "LTE Mobile",
+    key: "mobile",
     icon: <MobileIcon fill="#FFFFFFC7" width={18} height={18} />,
     plan: {
       feature: [
@@ -67,19 +69,18 @@ const pricingTabs = {
         "Dedicated",
         "API access",
       ],
-      price1GB: 9.87,
-      price13GB: 200.87,
     },
   },
 };
 
 const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
-  const [activeTab, setActiveTab] = useState<keyof typeof pricingTabs>("tab1");
+  const [activeTab, setActiveTab] =
+    useState<keyof typeof pricingTabs>("residential");
   const [activeCard, setActiveCard] = useState<string | null>(null);
   const [gigRange, setGigRange] = useState([1]);
+  const [activeProduct, setActiveProduct] = useState<any>();
 
-  const activePrice1GB = pricingTabs[activeTab].plan.price1GB;
-  const activePrice13GB = pricingTabs[activeTab].plan.price13GB;
+  const { data } = useFetch(getPricings, true);
 
   const activefeatures = pricingTabs[activeTab].plan.feature;
 
@@ -87,12 +88,16 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
     setGigRange(values);
   }
 
-  const handleCardClick = (cardTitle: string) => {
-    setActiveCard(cardTitle);
+  const handleProductChange = (product: any) => {
+    setActiveProduct(product);
+    setActiveCard(product.name);
   };
 
   return (
-    <div className={`${className} flex flex-col gap-8 md:gap-[56px]`}>
+    <div
+      className={`${className} flex flex-col gap-8 md:gap-[56px]`}
+      id="pricing"
+    >
       <div className="flex flex-col items-center justify-center gap-4 lg:px-[295px]">
         <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-5 md:leading-[64px]">
           Pricing Packages
@@ -110,35 +115,17 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
 
       <div className="grid grid-cols-1 xl:grid-cols-[calc(100%_-_872px)_872px] place-content-center gap-6">
         <div className="flex flex-col gap-3">
-          <PricingCard
-            title="Rotating Residential"
-            description="GB"
-            isActive={activeCard === "Rotating Residential"}
-            icon={<HomeIcon2 />}
-            onClick={() => {
-              handleCardClick("Rotating Residential");
-            }}
-          />
-
-          <PricingCard
-            title="Unlimited Residential"
-            description="Plan"
-            isActive={activeCard === "Unlimited Residential"}
-            icon={<MarkerTimeIcon />}
-            onClick={() => {
-              handleCardClick("Unlimited Residential");
-            }}
-          />
-
-          <PricingCard
-            title="Static Residential"
-            description="Plan"
-            isActive={activeCard === "Static Residential"}
-            icon={<ArchiveIcon />}
-            onClick={() => {
-              handleCardClick("Static Residential");
-            }}
-          />
+          {data?.[activeTab].map((product) => (
+            <PricingCard
+              title={product.display_name}
+              description="GB"
+              isActive={activeCard === product.name}
+              icon={<HomeIcon2 />}
+              onClick={() => {
+                handleProductChange(product);
+              }}
+            />
+          ))}
         </div>
 
         <div className="grid gap-10 md:gap-0 grid-cols-1 md:grid-cols-[475px_calc(100%_-_475px)] xl:grid-cols-[535px_calc(100%_-_535px)] rounded-3xl bg-background2 border-[1px] border-[#FFFFFF1A]">
@@ -185,10 +172,10 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
             <div className="rounded-xl bg-background1 p-1 md:p-3 flex items-center justify-between">
               <div className="flex items-center gap-1">
                 <p className="font-montserrat text-xs leading-[24px] font-normal text-bodyGray">
-                  Price 1GB :
+                  Price:
                 </p>
                 <p className="text-white font-montserrat font-semibold text-sm leading-[28px]">
-                  ${activePrice1GB}
+                  ${1}
                 </p>
               </div>
 
@@ -197,7 +184,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   Price 13GB :
                 </p>
                 <p className="text-white font-montserrat font-semibold text-sm leading-[28px]">
-                  ${activePrice13GB}
+                  ${2}
                 </p>
               </div>
             </div>
@@ -255,10 +242,11 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   </p>
                 </div>
               </div>
-
-              <Button variant={"primary"} fullWidth={true}>
-                Buy Now
-              </Button>
+              <Link href={"https://dashboard.coreproxy.io"} className="w-full">
+                <Button variant={"primary"} fullWidth={true}>
+                  Buy Now
+                </Button>
+              </Link>
             </div>
           </div>
         </div>

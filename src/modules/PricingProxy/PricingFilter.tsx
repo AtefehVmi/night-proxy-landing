@@ -7,8 +7,6 @@ import { cn } from "@/utils/cn";
 
 interface Plan {
   feature: string[];
-  price1GB: number;
-  price13GB: number;
 }
 
 interface PricingTab {

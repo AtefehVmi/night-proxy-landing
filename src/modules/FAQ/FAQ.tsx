@@ -48,7 +48,7 @@ const FAQ: React.FC<FAQProps> = ({ className }) => {
   });
 
   return (
-    <div className={`${className}`}>
+    <div className={`${className}`} id="faq">
       <div className="flex flex-col items-center justify-center gap-4 xl:px-[295px]">
         <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-10 md:leading-[64px] whitespace-nowrap">
           Frequently Asked Questions

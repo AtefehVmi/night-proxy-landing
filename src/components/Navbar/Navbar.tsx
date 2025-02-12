@@ -4,14 +4,16 @@ import Button from "../Button/Button";
 import React, { useState } from "react";
 import { cn } from "@/utils/cn";
 import { useScreenContext } from "../../contexts/ScreenContext";
+import FullLogo from "public/img/logo/logo_full.png";
 import HamburgerMenu from "../HamburgerMenu/HamburgerMenu";
 import Image from "next/image";
+import Link from "next/link";
 
 interface NavbarProps {
   className?: string;
 }
 
-const navbarItems = ["Products", "Pricing", "Blog", "FAQ"];
+const navbarItems = ["Products", "Pricing", "FAQ"];
 
 const Navbar: React.FC<NavbarProps> = ({ className }) => {
   const [activeTab, setActiveTab] = useState<string | null>(null);
@@ -26,7 +28,9 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
     <div
       className={`${className} flex items-center justify-evenly lg:justify-around py-4 lg:py-8 border-b-[1px] border-headerBorder`}
     >
-      <Logo />
+      <Link href={"/"}>
+        <Image src={FullLogo} width={187} quality={95} alt="CoreProxy" />
+      </Link>
 
       <ul className="flex gap-4 lg:gap-8 font-normal text-sm lg:text-base leading-6 lg:leading-8 font-montserrat">
         {navbarItems.map((item, index) => (
@@ -38,7 +42,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
               item !== activeTab ? "text-bodyGray" : "text-white"
             )}
           >
-            <div className="flex flex-col">
+            <Link className="flex flex-col" href={`#${item.toLowerCase()}`}>
               {item}
               {item !== activeTab ? (
                 ""
@@ -47,14 +51,18 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
                   -
                 </span>
               )}
-            </div>
+            </Link>
           </li>
         ))}
       </ul>
 
       <div className="flex gap-1">
-        <Button variant="tertiary">Login</Button>
-        <Button variant="primary">Buy Now</Button>
+        <Link href={"https://dashboard.coreproxy.io"}>
+          <Button variant="tertiary">Login</Button>
+        </Link>
+        <Link href={"https://dashboard.coreproxy.io"}>
+          <Button variant="primary">Buy Now</Button>
+        </Link>
       </div>
     </div>
   ) : (

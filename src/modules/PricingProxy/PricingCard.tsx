@@ -35,9 +35,6 @@ const PricingCard: React.FC<PricingCardsProps> = (props) => {
             <p className="text-white font-semibold font-montserrat text-sm md:text-base leading-7 md:leading-[36px]">
               {title}
             </p>
-            <p className="text-bodyGray text-xs md:text-sm leading-5 md:leading-[28px] font-montserrat font-normal mt-[-7px]">
-              {description}
-            </p>
           </div>
         </div>
         {isActive && (

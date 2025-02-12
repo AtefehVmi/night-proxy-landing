@@ -133,7 +133,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
 
         <div className="relative grid md:grid-cols-2 lg:flex lg:flex-col gap-3 xl:gap-6">
           <div className="relative min-h-[204px] overflow-hidden rounded-3xl bg-background2 border-[1px] border-[#FFFFFF1A]">
-            <div className="absolute top-[96px] left-0 w-[424px] h-[108px] bg-radial-gradient z-10"></div>
+            <div className="absolute top-[96px] left-0 w-full md:w-[424px] h-[108px] bg-radial-gradient z-10"></div>
 
             <div className="flex flex-col pt-6 pl-6">
               <div className="flex items-center justify-start gap-2">
@@ -147,7 +147,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
               </p>
             </div>
 
-            <div className="flex flex-col items-center gap-[14px] mt-1 absolute top-[110px] left-[-25px] w-[475px]">
+            <div className="flex flex-col items-center gap-[14px] mt-1 absolute top-[110px] left-[-25px] w-full md:w-[475px]">
               <div className="flex items-center gap-3 whitespace-nowrap text-white font-montserrat font-normal text-sm leading-[28px] overflow-hidden">
                 <p>Germany</p>
                 <span className="h-1 w-1 rounded-full bg-backgroundGrey text-transparent">
