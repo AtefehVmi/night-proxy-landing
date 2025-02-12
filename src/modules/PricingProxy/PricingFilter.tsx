@@ -22,7 +22,6 @@ interface PricingTabTypes {
 interface PropTypes {
   pricingTabs: PricingTabTypes;
   activeTab: keyof PricingTabTypes;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   onTabChange: any;
 }
 

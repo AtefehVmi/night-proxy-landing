@@ -12,7 +12,7 @@ export interface PricingCardsProps {
 }
 
 const PricingCard: React.FC<PricingCardsProps> = (props) => {
-  const { icon, title, description, isActive, onClick } = props;
+  const { icon, title, isActive, onClick } = props;
   return (
     <Card
       onClick={onClick}

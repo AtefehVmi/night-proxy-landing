@@ -1,19 +1,17 @@
-import DatabaseIcon from "../../components/icons/DatabaseIcon";
-import HomeIcon from "../../components/icons/HomeIcon";
-import HomeIcon2 from "../../../public/img/icons/home-location-alt.svg";
-import MobileIcon from "../../components/icons/MobileIcon";
-import ArchiveIcon from "../../../public/img/icons/archive.svg";
-import MarkerTimeIcon from "../../../public/img/icons/marker-time.svg";
-import CheckIcon from "../../../public/img/icons/check.svg";
+import DatabaseIcon from "@/components/icons/DatabaseIcon";
+import HomeIcon from "@/components/icons/HomeIcon";
+import HomeIcon2 from "public/img/icons/home-location-alt.svg";
+import MobileIcon from "@/components/icons/MobileIcon";
+import CheckIcon from "public/img/icons/check.svg";
 
 import PricingCard from "./PricingCard";
-import Button from "../../components/Button/Button";
 import { useState } from "react";
 import PricingFilter from "./PricingFilter";
 import { Range } from "react-range";
 import useFetch from "@/hooks/useFetch";
 import { getPricings } from "@/services/Api";
 import Link from "next/link";
+import Button from "@/components/Button/Button";
 
 interface PricingProxyProps {
   className?: string;
@@ -117,6 +115,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
         <div className="flex flex-col gap-3">
           {data?.[activeTab].map((product) => (
             <PricingCard
+              key={product.name}
               title={product.display_name}
               description="GB"
               isActive={activeCard === product.name}
@@ -175,7 +174,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   Price:
                 </p>
                 <p className="text-white font-montserrat font-semibold text-sm leading-[28px]">
-                  ${1}
+                  ${activeProduct?.plans?.[0]?.price ?? 2}
                 </p>
               </div>
 
