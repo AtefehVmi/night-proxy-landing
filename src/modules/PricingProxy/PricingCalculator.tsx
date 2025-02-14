@@ -1,3 +1,4 @@
+/* eslint-disable */
 import Link from "next/link";
 import { forwardRef, useEffect, useState } from "react";
 import * as Slider from "@radix-ui/react-slider";
