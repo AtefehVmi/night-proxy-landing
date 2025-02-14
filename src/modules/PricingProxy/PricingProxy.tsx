@@ -5,7 +5,7 @@ import MobileIcon from "@/components/icons/MobileIcon";
 import CheckIcon from "public/img/icons/check.svg";
 
 import PricingCard from "./PricingCard";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import PricingFilter from "./PricingFilter";
 import { Range } from "react-range";
 import useFetch from "@/hooks/useFetch";
@@ -82,6 +82,10 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
 
   const activefeatures = pricingTabs[activeTab].plan.feature;
 
+  useEffect(() => {
+    setActiveProduct(data?.residential[0]);
+  }, [data]);
+
   function onChangeGig(values: number[]) {
     setGigRange(values);
   }
@@ -89,6 +93,13 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
   const handleProductChange = (product: any) => {
     setActiveProduct(product);
     setActiveCard(product.name);
+  };
+
+  const getUnit = () => {
+    if (activeProduct?.id === 2) {
+      return "GB";
+    }
+    return "Plan";
   };
 
   return (
@@ -138,7 +149,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   min={1}
                   max={500}
                   renderTrack={({ props, children }) => {
-                    const percentage = ((gigRange[0] - 1) / (500 - 1)) * 100; // Calculate the percentage of the filled track
+                    const percentage = ((gigRange[0] - 1) / (500 - 1)) * 100;
                     return (
                       <div
                         {...props}
@@ -180,10 +191,10 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
 
               <div className="flex items-center gap-1">
                 <p className="font-montserrat text-xs leading-[24px] font-normal text-bodyGray">
-                  Price 13GB :
+                  Price Per {gigRange[0]} {getUnit()}:
                 </p>
                 <p className="text-white font-montserrat font-semibold text-sm leading-[28px]">
-                  ${2}
+                  ${(activeProduct?.plans?.[0]?.price * gigRange[0]).toFixed(2)}
                 </p>
               </div>
             </div>
@@ -216,28 +227,22 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
               <div className="flex flex-col gap-3 md:gap-[25px]">
                 <div className="flex items-center justify-between">
                   <p className="text-bodyGray text-sm font-normal leading-[28px] font-montserrat">
-                    Price per proxy
+                    Unit Price:
                   </p>
                   <p className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px]">
-                    $6.50
+                    ${activeProduct?.plans[0]?.price ?? 2}
                   </p>
                 </div>
 
                 <div className="flex items-center justify-between">
                   <p className="text-bodyGray text-sm font-normal leading-[28px] font-montserrat">
-                    Discount
+                    Total Price
                   </p>
                   <p className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px]">
-                    10%
-                  </p>
-                </div>
-
-                <div className="flex items-center justify-between">
-                  <p className="text-bodyGray text-sm font-normal leading-[28px] font-montserrat">
-                    Total
-                  </p>
-                  <p className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px]">
-                    $5.85
+                    $
+                    {(
+                      (activeProduct?.plans?.[0]?.price ?? 2) * gigRange[0]
+                    ).toFixed(2)}
                   </p>
                 </div>
               </div>

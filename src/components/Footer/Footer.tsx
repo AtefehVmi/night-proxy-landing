@@ -39,12 +39,12 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
             </p>
             <Image src={FullLogo} width={187} quality={95} alt="CoreProxy" />
             <div className="flex gap-[6px] md:gap-4 lg:gap-8">
-              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
-                Terms of Service
-              </p>
-              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
-                Privacy Policy
-              </p>
+              <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]"></p>
+              <Link href={"/privacy-policy"}>
+                <p className="font-montserrat font-semibold text-bodyGray opacity-[75%] text-[10px] md:text-xs lg:text-sm leading-3 md:leading-[28px]">
+                  Privacy Policy
+                </p>
+              </Link>
             </div>
           </div>
         </div>

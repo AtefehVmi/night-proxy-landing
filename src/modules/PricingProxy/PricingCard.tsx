@@ -2,6 +2,7 @@ import React from "react";
 import Card from "./Card";
 import ArrowUpIcon from "../../../public/img/icons/arrow-alt-up.svg";
 import Button from "../../components/Button/Button";
+import Link from "next/link";
 
 export interface PricingCardsProps {
   icon?: React.ReactElement<{ className?: string }>;
@@ -38,9 +39,11 @@ const PricingCard: React.FC<PricingCardsProps> = (props) => {
           </div>
         </div>
         {isActive && (
-          <Button variant={"primarySmall"}>
-            <ArrowUpIcon />
-          </Button>
+          <Link href={"https://dashboard.coreproxy.io"}>
+            <Button variant={"primarySmall"}>
+              <ArrowUpIcon />
+            </Button>
+          </Link>
         )}
       </header>
     </Card>

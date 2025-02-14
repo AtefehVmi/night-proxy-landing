@@ -38,11 +38,11 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
             key={index}
             onClick={() => handleTabClick(item)}
             className={cn(
-              "cursor-pointer",
+              "cursor-pointer hover:text-white",
               item !== activeTab ? "text-bodyGray" : "text-white"
             )}
           >
-            <Link className="flex flex-col" href={`#${item.toLowerCase()}`}>
+            <Link className="flex flex-col" href={`/#${item.toLowerCase()}`}>
               {item}
               {item !== activeTab ? (
                 ""

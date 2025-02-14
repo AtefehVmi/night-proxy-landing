@@ -36,7 +36,7 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
       <main className="font-montserrat text-bodyGray font-normal text-xs md:text-sm leading-5 md:leading-[28px]">
         {children}
       </main>
-      <div className="flex gap-2 items-center cursor-pointer">
+      <div className="relative z-10 flex gap-2 items-center cursor-pointer">
         <Link href={"https://dashboard.coreproxy.io"}>
           <p className="text-white text-[11px] md:text-[13px] font-montserrat font-semibold leading-[26px]">
             Buy Now
