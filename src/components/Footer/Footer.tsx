@@ -1,9 +1,7 @@
 import React from "react";
 
-import Facebook from "public/img/facebook-black.svg";
-import Twitter from "public/img/twitter-black.svg";
-import Vimeo from "public/img/vimeo-black.svg";
-import Youtube from "public/img/youtube-black.svg";
+import DiscordIcon from "public/img/discord.svg";
+import TelegramIcon from "public/img/telegram.svg";
 import FullLogo from "public/img/logo/logo_full.png";
 import Link from "next/link";
 import Image from "next/image";
@@ -22,12 +20,15 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
               <Link href={"#products"}>Products</Link>
               <Link href={"#faq"}>FAQ</Link>
               <Link href={"#pricing"}>Pricing</Link>
+              <Link href={"https://t.me/CoreProxyio"}>Support</Link>
             </div>
             <div className="flex gap-7 lg:gap-10">
-              <Facebook />
-              <Twitter />
-              <Vimeo />
-              <Youtube />
+              <Link href={"https://discord.gg/WF2RGkau2j"}>
+                <DiscordIcon />
+              </Link>
+              <Link href={"https://t.me/CoreProxyio"}>
+                <TelegramIcon />
+              </Link>
             </div>
           </div>
           <div className="text-transparent bg-background400 h-[1px] w-full">
