@@ -21,6 +21,7 @@ export default function App({ Component, pageProps }) {
           property="og:description"
           content="130M+ IPs across 195+ Countries with 6 different types of proxies to cover all your needs. Scrape away without restrictions."
         />
+        <meta name="heleket" content="b1cbf74b" />
         <meta name="theme-color" content="#0052F2" />
         <link
           rel="icon"
