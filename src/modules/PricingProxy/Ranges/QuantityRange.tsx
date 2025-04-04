@@ -15,8 +15,8 @@ const QuantityRange = ({ min, max, values, onChange }: QuantityRangeProps) => {
         <Range
           onChange={onChange}
           values={values}
-          min={1}
-          max={500}
+          min={min ?? 1}
+          max={max ?? 500}
           renderTrack={({ props, children }) => {
             const percentage = ((values[0] - 1) / (500 - 1)) * 100;
             return (

@@ -7,7 +7,6 @@ import CheckIcon from "public/img/icons/check.svg";
 import PricingCard from "./PricingCard";
 import { useEffect, useState } from "react";
 import PricingFilter from "./PricingFilter";
-import { Range } from "react-range";
 import useFetch from "@/hooks/useFetch";
 import { getPricings } from "@/services/Api";
 import Link from "next/link";
