@@ -5,6 +5,15 @@ export const instance = axios.create({
   withCredentials: true,
 });
 
+export interface Plan {
+  duration: number;
+  id: number;
+  name: string;
+  price: string;
+  active: boolean;
+  minimum_quantity: number;
+}
+
 export async function getPricings(): Promise<{
   residential: any[];
   datacenter: any[];

@@ -12,6 +12,8 @@ import useFetch from "@/hooks/useFetch";
 import { getPricings } from "@/services/Api";
 import Link from "next/link";
 import Button from "@/components/Button/Button";
+import DurationRange from "./Ranges/DurationRange";
+import QuantityRange from "./Ranges/QuantityRange";
 
 interface PricingProxyProps {
   className?: string;
@@ -77,6 +79,14 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
   const [activeCard, setActiveCard] = useState<string | null>(null);
   const [gigRange, setGigRange] = useState([1]);
   const [activeProduct, setActiveProduct] = useState<any>();
+  const [selectedDurationIndex, setSelectedDurationIndex] = useState(0);
+
+  const durationBasedProducts = [3, 7, 4, 8];
+  const isDurationBased = durationBasedProducts.includes(activeProduct?.id);
+
+  const onChangeDuration = (values: number[]) => {
+    setSelectedDurationIndex(values[0]);
+  };
 
   const { data } = useFetch(getPricings, true);
 
@@ -140,52 +150,30 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
 
         <div className="grid gap-10 md:gap-0 grid-cols-1 md:grid-cols-[475px_calc(100%_-_475px)] xl:grid-cols-[535px_calc(100%_-_535px)] rounded-3xl bg-background2 border-[1px] border-[#FFFFFF1A]">
           <div className="flex flex-col gap-4 pt-5 md:py-8 px-4 md:px-8">
-            {/* range */}
-            <div className="w-full min-w-[200px] md:min-w-[300px] max-w-[471px] flex items-center justify-between gap-[30px]">
-              <div className="w-full min-w-[250px] md:max-w-[471px] h-auto">
-                <Range
-                  onChange={onChangeGig}
-                  values={gigRange}
-                  min={1}
-                  max={500}
-                  renderTrack={({ props, children }) => {
-                    const percentage = ((gigRange[0] - 1) / (500 - 1)) * 100;
-                    return (
-                      <div
-                        {...props}
-                        className="relative h-[14px] w-full max-w-[584px] rounded-[20px]"
-                        style={props.style}
-                      >
-                        <div
-                          className="absolute h-full bg-primary rounded-[20px]"
-                          style={{ width: `${percentage}%` }}
-                        />
-                        <div
-                          className="absolute h-full bg-background400 right-0 rounded-[20px]"
-                          style={{ width: `${100 - percentage}%` }}
-                        />
-                        {children}
-                      </div>
-                    );
-                  }}
-                  renderThumb={({ props }) => (
-                    <div
-                      {...props}
-                      key={props.key}
-                      className="relative shadow-range-thumb w-6 h-6 border-[4px] border-white rounded-full bg-primary outline-none"
-                    ></div>
-                  )}
-                />
-              </div>
-            </div>
-
+            {isDurationBased ? (
+              <DurationRange
+                plans={activeProduct.plans}
+                selectedDurationIndex={selectedDurationIndex}
+                onChange={onChangeDuration}
+              />
+            ) : (
+              <QuantityRange
+                min={1}
+                max={500}
+                values={gigRange}
+                onChange={onChangeGig}
+              />
+            )}
             <div className="rounded-xl bg-background1 p-1 md:p-3 flex items-center justify-between">
               <div className="flex items-center gap-1">
                 <p className="font-montserrat text-xs leading-[24px] font-normal text-bodyGray">
                   Price:
                 </p>
                 <p className="text-white font-montserrat font-semibold text-sm leading-[28px]">
-                  ${activeProduct?.plans?.[0]?.price ?? 2}
+                  $
+                  {isDurationBased
+                    ? activeProduct?.plans?.[selectedDurationIndex]?.price
+                    : activeProduct?.plans?.[0]?.price ?? 2}
                 </p>
               </div>
 
@@ -194,11 +182,15 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   Price Per {gigRange[0]} {getUnit()}:
                 </p>
                 <p className="text-white font-montserrat font-semibold text-sm leading-[28px]">
-                  ${(activeProduct?.plans?.[0]?.price * gigRange[0]).toFixed(2)}
+                  $
+                  {isDurationBased
+                    ? activeProduct?.plans?.[selectedDurationIndex]?.price
+                    : (activeProduct?.plans?.[0]?.price * gigRange[0]).toFixed(
+                        2
+                      )}
                 </p>
               </div>
             </div>
-
             {/*active features */}
             <div className="grid grid-cols-1 md:grid-cols-2 whitespace-nowrap gap-3 md:gap-[31px]">
               {activefeatures.map((feature, index) => (
@@ -230,7 +222,10 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                     Unit Price:
                   </p>
                   <p className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px]">
-                    ${activeProduct?.plans[0]?.price ?? 2}
+                    $
+                    {isDurationBased
+                      ? activeProduct?.plans?.[selectedDurationIndex]?.price
+                      : activeProduct?.plans?.[0]?.price ?? 2}
                   </p>
                 </div>
 
@@ -240,9 +235,11 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   </p>
                   <p className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px]">
                     $
-                    {(
-                      (activeProduct?.plans?.[0]?.price ?? 2) * gigRange[0]
-                    ).toFixed(2)}
+                    {isDurationBased
+                      ? activeProduct?.plans?.[selectedDurationIndex]?.price
+                      : (
+                          activeProduct?.plans?.[0]?.price * gigRange[0]
+                        ).toFixed(2)}
                   </p>
                 </div>
               </div>
