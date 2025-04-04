@@ -101,6 +101,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
 
   const handleProductChange = (product: any) => {
     setActiveProduct(product);
+    setSelectedDurationIndex(0);
     setActiveCard(product.name);
   };
 
