@@ -1,4 +1,3 @@
-import Logo from "../../../public/img/logo/logo.svg";
 import MenuIcon from "../../../public/img/icons/bars-sort.svg?url";
 import Button from "../Button/Button";
 import React, { useState } from "react";
@@ -71,7 +70,9 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
         openMenu ? "pb-36 pt-4" : "py-4"
       }`}
     >
-      <Logo height={30} />
+      <Link href={"/"}>
+        <Image src={FullLogo} width={130} quality={95} alt="CoreProxy" />
+      </Link>
       {openMenu && (
         <HamburgerMenu
           navbarItems={navbarItems}
