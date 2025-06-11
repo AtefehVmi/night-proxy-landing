@@ -92,8 +92,13 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
   const activefeatures = pricingTabs[activeTab].plan.feature;
 
   useEffect(() => {
-    setActiveProduct(data?.residential[0]);
-  }, [data]);
+    const defaultProduct = data?.[activeTab]?.[0];
+    if (defaultProduct) {
+      setActiveProduct(defaultProduct);
+      setSelectedDurationIndex(0);
+      setActiveCard(defaultProduct.name);
+    }
+  }, [activeTab, data]);
 
   function onChangeGig(values: number[]) {
     setGigRange(values);
