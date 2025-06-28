@@ -1,6 +1,6 @@
 import React from "react";
 import Card from "./Card";
-import ArrowRightIcon from "../../../public/img/icons/arrow-small-right.svg";
+import ArrowRightIcon from "public/img/icons/arrow-small-right.svg";
 import Link from "next/link";
 
 export interface ProxyCardsProps {

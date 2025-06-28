@@ -1,7 +1,7 @@
 import React from "react";
 import Card from "./Card";
-import ArrowUpIcon from "../../../public/img/icons/arrow-alt-up.svg";
-import Button from "../../components/Button/Button";
+import ArrowUpIcon from "public/img/icons/arrow-alt-up.svg";
+import Button from "@/components/Button/Button";
 import Link from "next/link";
 
 export interface PricingCardsProps {

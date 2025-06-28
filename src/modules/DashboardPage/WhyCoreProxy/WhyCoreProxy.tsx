@@ -1,6 +1,6 @@
 import Image from "next/image";
 import ModelCubeIcon from "public/img/icons/model-cube.svg";
-import Button from "../../components/Button/Button";
+import Button from "@/components/Button/Button";
 import WhyCoreCard from "./WhyCoreCard";
 import ArchiveIcon from "public/img/icons/archive.svg";
 import HomeIcon from "public/img/icons/home-location-alt.svg";

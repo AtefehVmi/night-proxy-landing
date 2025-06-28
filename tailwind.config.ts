@@ -50,6 +50,7 @@ export default {
         "2xl": "1920px",
         "3xl": "2560px",
       },
+      margin: { 30: "30px" },
     },
   },
 

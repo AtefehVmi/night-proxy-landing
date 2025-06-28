@@ -88,6 +88,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
   };
 
   const { data } = useFetch(getPricings, true);
+  console.log(data);
 
   const activefeatures = pricingTabs[activeTab].plan.feature;
 

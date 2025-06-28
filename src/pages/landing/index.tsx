@@ -1,13 +1,13 @@
 import Navbar from "@/components/Navbar/Navbar";
-import Hero from "@/modules/Hero/Hero";
-import Statistics from "@/modules/Statistics/Statistics";
-import IntroProxy from "@/modules/IntroProxy/IntroProxy";
-import WhyCoreProxy from "@/modules/WhyCoreProxy/WhyCoreProxy";
-import Location from "@/modules/Location/Location";
-import Dashboard from "@/modules/Dashboard/Dashboard";
-import FAQ from "@/modules/FAQ/FAQ";
+import Statistics from "@/modules/DashboardPage/Statistics/Statistics";
+import IntroProxy from "@/modules/DashboardPage/IntroProxy/IntroProxy";
+import Location from "@/modules/DashboardPage/Location/Location";
+import Dashboard from "@/modules/DashboardPage/Dashboard/Dashboard";
+import FAQ from "@/modules/DashboardPage/FAQ/FAQ";
 import Footer from "@/components/Footer/Footer";
-import PricingProxy from "@/modules/PricingProxy/PricingProxy";
+import PricingProxy from "@/modules/DashboardPage/PricingProxy/PricingProxy";
+import Hero from "@/modules/DashboardPage/Hero/Hero";
+import WhyCoreProxy from "@/modules/DashboardPage/WhyCoreProxy/WhyCoreProxy";
 
 const Landing = () => {
   return (

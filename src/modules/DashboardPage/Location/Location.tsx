@@ -1,15 +1,15 @@
 import LocationCard from "./LocationCard";
-import UsaIcon from "../../../public/img/flags/united-states.svg?url";
-import CanadaIcon from "../../../public/img/flags/canada.svg?url";
-import GermanyIcon from "../../../public/img/flags/germany.svg?url";
-import EnglandIcon from "../../../public/img/flags/england.svg?url";
-import JapanIcon from "../../../public/img/flags/japan.svg?url";
-import RussiaIcon from "../../../public/img/flags/russia.svg?url";
-import SKoreaIcon from "../../../public/img/flags/south-korea.svg?url";
-import SwedenIcon from "../../../public/img/flags/sweden.svg?url";
+import UsaIcon from "public/img/flags/united-states.svg?url";
+import CanadaIcon from "public/img/flags/canada.svg?url";
+import GermanyIcon from "public/img/flags/germany.svg?url";
+import EnglandIcon from "public/img/flags/england.svg?url";
+import JapanIcon from "public/img/flags/japan.svg?url";
+import RussiaIcon from "public/img/flags/russia.svg?url";
+import SKoreaIcon from "public/img/flags/south-korea.svg?url";
+import SwedenIcon from "public/img/flags/sweden.svg?url";
 
 import Image from "next/image";
-import Vector from "../../../public/img/Vector.svg?url";
+import Vector from "public/img/Vector.svg?url";
 import React from "react";
 
 interface LocationProps {

@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
-import CaretDown from "../../../public/img/icons/CaretDown.svg";
-import CaretRight from "../../../public/img/icons/CaretRight.svg";
+import CaretDown from "public/img/icons/CaretDown.svg";
+import CaretRight from "public/img/icons/CaretRight.svg";
 import { cn } from "@/utils/cn";
 
 const DrawerCard = ({

@@ -1,6 +1,6 @@
 import Image from "next/image";
-import DashboardImage from "../../../public/img/Dashboard.svg?url";
-import ResidentialImage from "../../../public/img/Residential.svg?url";
+import DashboardImage from "public/img/Dashboard.svg?url";
+import ResidentialImage from "public/img/Residential.svg?url";
 import React from "react";
 
 interface DashboardProps {
