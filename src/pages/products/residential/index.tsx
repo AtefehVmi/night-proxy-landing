@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar/Navbar";
 import Hero from "@/modules/Products/Hero";
 import Locations from "@/modules/Products/Locations";
+import WhatIsProxy from "@/modules/Products/WhatIsProxy";
 import HeroImage from "public/img/products/residential-hero.png";
 
 const ResidentialPage = () => {
@@ -29,6 +30,12 @@ const ResidentialPage = () => {
         />
 
         <Locations className="mt-[228px]" />
+        <WhatIsProxy
+          className="mt-[220px]"
+          stats={{ country: 1000, users: 8, ips: 4 }}
+          title="What is a Residential Proxy"
+          desc="A residential proxy is an intermediary server that routes internet traffic through an IP address tied to a real physical location provided by an Internet Service Provider (ISP), rather than a data center. These IP addresses are assigned to actual households, making the traffic appear as though it originates from a legitimate residential user."
+        />
       </div>
     </div>
   );
