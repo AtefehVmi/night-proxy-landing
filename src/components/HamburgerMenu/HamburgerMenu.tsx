@@ -1,5 +1,5 @@
-import Logo from "../../../public/img/logo/logo.svg";
-import Cross from "../../../public/img/icons/cross.svg?url";
+import Logo from "public/img/logo/logo.svg";
+import Cross from "public/img/icons/cross.svg?url";
 import Image from "next/image";
 import React from "react";
 import { cn } from "@/utils/cn";

@@ -51,6 +51,9 @@ export default {
         "3xl": "2560px",
       },
       margin: { 30: "30px" },
+      fontSize: {
+        32: ["32px", { lineHeight: "64px" }],
+      },
     },
   },
 

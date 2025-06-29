@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar/Navbar";
 import Hero from "@/modules/Products/Hero";
+import Locations from "@/modules/Products/Locations";
 import HeroImage from "public/img/products/residential-hero.png";
 
 const ResidentialPage = () => {
@@ -26,6 +27,8 @@ const ResidentialPage = () => {
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
+
+        <Locations className="mt-[228px]" />
       </div>
     </div>
   );

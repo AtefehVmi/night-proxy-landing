@@ -1,10 +1,10 @@
-import MenuIcon from "../../../public/img/icons/bars-sort.svg?url";
-import Button from "../Button/Button";
+import MenuIcon from "public/img/icons/bars-sort.svg?url";
+import Button from "@/components/Button/Button";
 import React, { useState } from "react";
 import { cn } from "@/utils/cn";
-import { useScreenContext } from "../../contexts/ScreenContext";
+import { useScreenContext } from "@/contexts/ScreenContext";
 import FullLogo from "public/img/logo/logo_full.png";
-import HamburgerMenu from "../HamburgerMenu/HamburgerMenu";
+import HamburgerMenu from "@/components/HamburgerMenu/HamburgerMenu";
 import Image from "next/image";
 import Link from "next/link";
 

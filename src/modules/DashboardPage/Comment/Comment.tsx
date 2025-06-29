@@ -1,8 +1,8 @@
 import CommentCard from "./CommentCard";
-import Profile1 from "../../../public/img/Ellipse1.svg?url";
-import Profile2 from "../../../public/img/Ellipse2.svg?url";
-import Profile3 from "../../../public/img/Ellipse3.svg?url";
-import Profile4 from "../../../public/img/Ellipse4.svg?url";
+import Profile1 from "public/img/Ellipse1.svg?url";
+import Profile2 from "public/img/Ellipse2.svg?url";
+import Profile3 from "public/img/Ellipse3.svg?url";
+import Profile4 from "public/img/Ellipse4.svg?url";
 import Image from "next/image";
 import React from "react";
 

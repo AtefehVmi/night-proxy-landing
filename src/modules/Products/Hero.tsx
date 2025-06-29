@@ -24,7 +24,7 @@ const Hero: React.FC<HeroProps> = ({
   return (
     <div className={cn("max-w-full mx-auto", className)}>
       <div className="flex justify-between max-w-[1320px] mx-auto">
-        <div className="max-w-[679px]">
+        <div className="w-1/2">
           <h1
             className="text-2xl md:text-4xl lg:text-5xl leading-10 md:leading-[80px] font-bold text-white"
             style={{

@@ -2,8 +2,8 @@ import React from "react";
 import Card from "./Card";
 import Image from "next/image";
 
-import FullStar from "../../../public/img/yellowStar.svg?url";
-import EmptyStar from "../../../public/img/emptyStar.svg?url";
+import FullStar from "public/img/yellowStar.svg?url";
+import EmptyStar from "public/img/emptyStar.svg?url";
 
 export interface ProxyCardsProps {
   image?: React.ReactElement<{ className?: string }>;
