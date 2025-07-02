@@ -1,6 +1,10 @@
+import Footer from "@/components/Footer/Footer";
 import Navbar from "@/components/Navbar/Navbar";
+import Comment from "@/modules/DashboardPage/Comment/Comment";
+import FAQ from "@/modules/DashboardPage/FAQ/FAQ";
 import Hero from "@/modules/Products/Hero";
 import Locations from "@/modules/Products/Locations";
+import PricingPackage from "@/modules/Products/PricingPackage";
 import WhatIsProxy from "@/modules/Products/WhatIsProxy";
 import HeroImage from "public/img/products/residential-hero.png";
 
@@ -36,6 +40,28 @@ const ResidentialPage = () => {
           title="What is a Residential Proxy"
           desc="A residential proxy is an intermediary server that routes internet traffic through an IP address tied to a real physical location provided by an Internet Service Provider (ISP), rather than a data center. These IP addresses are assigned to actual households, making the traffic appear as though it originates from a legitimate residential user."
         />
+
+        <PricingPackage
+          label="Pricing Package Residentials"
+          features={[
+            "Unlimited traffic",
+            "Unlimited traffic",
+            "99.9% uptime",
+            "Premium ISP providers",
+            "SOCKS5 supported",
+            "Dedicated",
+            "Dedicated",
+            "API access",
+          ]}
+          className="mt-[220px]"
+        />
+
+        <Comment className="mt-[242px]" />
+        <FAQ className="mt-[239px] mb-[289px]" />
+      </div>
+
+      <div className={`footer`}>
+        <Footer className={"mt-[250px] md:mt-[254px] pb-[58px]"} />
       </div>
     </div>
   );
