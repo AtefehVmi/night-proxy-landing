@@ -23,8 +23,8 @@ const Hero: React.FC<HeroProps> = ({
 }) => {
   return (
     <div className={cn("max-w-full mx-auto", className)}>
-      <div className="flex justify-between max-w-[1320px] mx-auto">
-        <div className="w-1/2">
+      <div className="flex flex-col md:flex-row justify-between items-center max-w-[1320px] mx-auto px-6 lg:px-0">
+        <div className="w-full lg:w-1/2">
           <h1
             className="text-2xl md:text-4xl lg:text-5xl leading-10 md:leading-[80px] font-bold text-white"
             style={{
@@ -56,7 +56,7 @@ const Hero: React.FC<HeroProps> = ({
           </Link>
         </div>
 
-        <div className="mx-32">
+        <div className="md:mx-32 mt-5 md:mt-0">
           <Image quality={100} priority src={image} alt="" />
         </div>
       </div>

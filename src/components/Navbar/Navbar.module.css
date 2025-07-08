@@ -1,0 +1,11 @@
+.li:hover .productMenu,
+.productMenu:hover {
+  display: block;
+}
+
+.li:hover .arrow {
+  transform: rotate(180deg);
+}
+.productMenu {
+  display: none;
+}

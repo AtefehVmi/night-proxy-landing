@@ -30,19 +30,19 @@ const countries = [
 
 const Locations = ({ className }: { className?: string }) => {
   return (
-    <div className={cn("max-w-[1320px] mx-auto", className)}>
+    <div className={cn("max-w-[1320px] mx-auto px-6 lg:px-0", className)}>
       <div className="max-w-[730px] mx-auto">
-        <p className="text-32 font-semibold text-white text-center font-montserrat">
+        <p className="text-sm md:text-32 font-semibold text-white text-center font-montserrat">
           Top Proxy Locations
         </p>
-        <p className="mt-4 text-base leading-8 text-bodyGray text-center font-montserrat">
+        <p className="mt-4 text-xs md:text-base md:leading-8 text-bodyGray text-center font-montserrat">
           Utilize one of the market&apos;s most reliable and largest proxy
           services, covering 195 countries globally, as well as collect public
           data block-free with AI-based Web Unblocker.
         </p>
       </div>
 
-      <div className="mt-14 grid grid-cols-4 gap-x-6 gap-y-8">
+      <div className="mt-14 grid grid-cols-1 lg::grid-cols-4 gap-x-6 gap-y-8">
         {countries.map((country) => (
           <div
             className="rounded-2xl border border-white/10 py-4 pl-4 bg-backgroundMain flex items-center gap-3"
@@ -50,10 +50,10 @@ const Locations = ({ className }: { className?: string }) => {
           >
             <Image width={72} height={72} src={country.flag} alt="" />
             <div>
-              <p className="text-xl font-semibold text-white font-montserrat">
+              <p className="text-sm md:text-xl font-semibold text-white font-montserrat">
                 {country.name}
               </p>
-              <p className="text-base text-bodyGray font-montserrat">
+              <p className="text-xs md:text-base text-bodyGray font-montserrat">
                 {country.ips.toLocaleString()}
               </p>
             </div>
