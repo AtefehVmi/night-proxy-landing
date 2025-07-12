@@ -7,7 +7,6 @@ import Link from "next/link";
 import Button from "@/components/Button/Button";
 import DurationRange from "../DashboardPage/PricingProxy/Ranges/DurationRange";
 import QuantityRange from "../DashboardPage/PricingProxy/Ranges/QuantityRange";
-import { usePathname } from "next/navigation";
 
 interface PricingPackageProps {
   className?: string;
@@ -16,76 +15,12 @@ interface PricingPackageProps {
   name?: string;
 }
 
-// const pricingTabs = {
-//   residential: {
-//     label: "Residential",
-//     key: "residential",
-//     icon: <HomeIcon fill="#FFFFFFC7" width={18} height={18} />,
-//     plan: {
-//       feature: [
-//         "Unlimited traffic",
-//         "Unlimited traffic",
-//         "99.9% uptime",
-//         "Premium ISP providers",
-//         "SOCKS5 supported",
-//         "Dedicated",
-//         "Dedicated",
-//         "API access",
-//       ],
-//     },
-//   },
-//   datacenter: {
-//     label: "Datacenter",
-//     key: "datacenter",
-//     icon: <DatabaseIcon fill="#FFFFFFC7" width={18} height={18} />,
-//     plan: {
-//       feature: [
-//         "Unlimited traffic",
-//         "Unlimited traffic",
-//         "99.9% uptime",
-//         "Premium ISP providers",
-//         "SOCKS5 supported",
-//         "Dedicated",
-//         "Dedicated",
-//         "API access",
-//       ],
-//     },
-//   },
-//   mobile: {
-//     label: "LTE Mobile",
-//     key: "mobile",
-//     icon: <MobileIcon fill="#FFFFFFC7" width={18} height={18} />,
-//     plan: {
-//       feature: [
-//         "Unlimited traffic",
-//         "Unlimited traffic",
-//         "99.9% uptime",
-//         "Premium ISP providers",
-//         "SOCKS5 supported",
-//         "Dedicated",
-//         "Dedicated",
-//         "API access",
-//       ],
-//     },
-//   },
-// };
-
 const PricingPackage: React.FC<PricingPackageProps> = ({
   className,
   features,
   label,
   name,
 }) => {
-  const pathname = usePathname();
-  type ProxyType = "residential" | "datacenter" | "mobile";
-  const initialTab = pathname?.split("/").pop() as ProxyType;
-
-  const activeTab: ProxyType = ["residential", "datacenter", "mobile"].includes(
-    initialTab
-  )
-    ? initialTab
-    : "residential";
-
   const [gigRange, setGigRange] = useState([1]);
   const [activeProduct, setActiveProduct] = useState<any>();
   const [selectedDurationIndex, setSelectedDurationIndex] = useState(0);
@@ -101,18 +36,17 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
   console.log(data);
 
   useEffect(() => {
-    const tabProducts = data?.[activeTab];
-    if (!tabProducts) return;
+    if (!data || !name) return;
 
-    const matchedProduct = tabProducts.find((product) => product.name === name);
+    const allProducts = Object.values(data).flat();
 
-    const selectedProduct = matchedProduct ?? tabProducts[0];
+    const matchedProduct = allProducts.find((product) => product.name === name);
 
-    if (selectedProduct) {
-      setActiveProduct(selectedProduct);
+    if (matchedProduct) {
+      setActiveProduct(matchedProduct);
       setSelectedDurationIndex(0);
     }
-  }, [activeTab, data, name]);
+  }, [data, name]);
 
   function onChangeGig(values: number[]) {
     setGigRange(values);
