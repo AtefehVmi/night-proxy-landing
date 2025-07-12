@@ -42,13 +42,17 @@ const Locations = ({ className }: { className?: string }) => {
         </p>
       </div>
 
-      <div className="mt-14 grid grid-cols-1 lg::grid-cols-4 gap-x-6 gap-y-8">
+      <div className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-x-2 md:gap-x-6 gap-y-8">
         {countries.map((country) => (
           <div
             className="rounded-2xl border border-white/10 py-4 pl-4 bg-backgroundMain flex items-center gap-3"
             key={country.name}
           >
-            <Image width={72} height={72} src={country.flag} alt="" />
+            <Image
+              src={country.flag}
+              alt=""
+              className="w-12 h-12 md:h-[72px] md:w-[72px]"
+            />
             <div>
               <p className="text-sm md:text-xl font-semibold text-white font-montserrat">
                 {country.name}

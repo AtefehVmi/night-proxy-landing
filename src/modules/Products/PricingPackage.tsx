@@ -1,4 +1,3 @@
-import HomeIcon2 from "public/img/icons/home-location-alt.svg";
 import CheckIcon from "public/img/icons/check.svg";
 
 import { useEffect, useState } from "react";
@@ -6,7 +5,6 @@ import useFetch from "@/hooks/useFetch";
 import { getPricings } from "@/services/Api";
 import Link from "next/link";
 import Button from "@/components/Button/Button";
-import PricingCard from "../DashboardPage/PricingProxy/PricingCard";
 import DurationRange from "../DashboardPage/PricingProxy/Ranges/DurationRange";
 import QuantityRange from "../DashboardPage/PricingProxy/Ranges/QuantityRange";
 import { usePathname } from "next/navigation";
@@ -15,6 +13,7 @@ interface PricingPackageProps {
   className?: string;
   features: string[];
   label: string;
+  name?: string;
 }
 
 // const pricingTabs = {
@@ -75,6 +74,7 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
   className,
   features,
   label,
+  name,
 }) => {
   const pathname = usePathname();
   type ProxyType = "residential" | "datacenter" | "mobile";
@@ -86,7 +86,6 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
     ? initialTab
     : "residential";
 
-  const [activeCard, setActiveCard] = useState<string | null>(null);
   const [gigRange, setGigRange] = useState([1]);
   const [activeProduct, setActiveProduct] = useState<any>();
   const [selectedDurationIndex, setSelectedDurationIndex] = useState(0);
@@ -102,23 +101,22 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
   console.log(data);
 
   useEffect(() => {
-    const defaultProduct = data?.[activeTab]?.[0];
-    if (defaultProduct) {
-      setActiveProduct(defaultProduct);
+    const tabProducts = data?.[activeTab];
+    if (!tabProducts) return;
+
+    const matchedProduct = tabProducts.find((product) => product.name === name);
+
+    const selectedProduct = matchedProduct ?? tabProducts[0];
+
+    if (selectedProduct) {
+      setActiveProduct(selectedProduct);
       setSelectedDurationIndex(0);
-      setActiveCard(defaultProduct.name);
     }
-  }, [activeTab, data]);
+  }, [activeTab, data, name]);
 
   function onChangeGig(values: number[]) {
     setGigRange(values);
   }
-
-  const handleProductChange = (product: any) => {
-    setActiveProduct(product);
-    setSelectedDurationIndex(0);
-    setActiveCard(product.name);
-  };
 
   const getUnit = () => {
     if (activeProduct?.id === 2) {
@@ -141,23 +139,8 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
         </p>
       </div>
 
-      <div className="grid grid-cols-1 xl:grid-cols-[calc(100%_-_872px)_872px] place-content-center gap-6">
-        <div className="flex flex-col gap-3">
-          {data?.[activeTab].map((product) => (
-            <PricingCard
-              key={product.name}
-              title={product.display_name}
-              description="GB"
-              isActive={activeCard === product.name}
-              icon={<HomeIcon2 />}
-              onClick={() => {
-                handleProductChange(product);
-              }}
-            />
-          ))}
-        </div>
-
-        <div className="grid gap-10 md:gap-0 grid-cols-1 md:grid-cols-[475px_calc(100%_-_475px)] xl:grid-cols-[535px_calc(100%_-_535px)] rounded-3xl bg-background2 border-[1px] border-[#FFFFFF1A]">
+      <div className="flex items-center justify-center">
+        <div className="flex flex-col md:flex-row gap-4 w-full md:w-fit rounded-3xl bg-background2 border-[1px] border-[#FFFFFF1A]">
           <div className="flex flex-col gap-4 pt-5 md:py-8 px-4 md:px-8">
             {isDurationBased ? (
               <DurationRange
@@ -224,7 +207,7 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
             <div className="hidden md:block w-[1px] h-[308px] text-transparent bg-background500 text-center">
               -
             </div>
-            <div className="flex flex-col w-full gap-8 md:gap-[56px] pb-5 md:py-[55px] px-[38px]">
+            <div className="flex flex-col gap-8 md:gap-[56px] pb-5 md:py-[55px] px-[38px] w-full md:w-[261px]">
               <div className="flex flex-col gap-3 md:gap-[25px]">
                 <div className="flex items-center justify-between">
                   <p className="text-bodyGray text-sm font-normal leading-[28px] font-montserrat">

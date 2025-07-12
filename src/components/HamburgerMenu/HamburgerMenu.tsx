@@ -11,8 +11,11 @@ import AngleDownIcon from "public/img/icons/angle-down.svg";
 import { usePathname } from "next/navigation";
 
 const productItems = [
-  { name: "Residential", href: "/products/rotating-residential" },
-  { name: "Datacenter", href: "/products/datacenter" },
+  { name: "Rotating Residential", href: "/products/rotating-residential" },
+  { name: "Static Residential", href: "/products/static-residential" },
+  { name: "Unlimited Residential", href: "/products/unlimited-residential" },
+  { name: "Rotating Datacenter", href: "/products/rotating-datacenter" },
+  { name: "Static Datacenter", href: "/products/static-datacenter" },
   { name: "LTE Mobile", href: "/products/mobile" },
 ];
 
