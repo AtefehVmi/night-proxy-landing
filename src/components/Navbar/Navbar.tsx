@@ -44,7 +44,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
         {navbarItems.map((item, index) => {
           const isRouteActive =
             item === "Products"
-              ? pathname.startsWith("/products")
+              ? pathname && pathname.includes("products")
               : pathname === `/#${item.toLowerCase()}`;
 
           return (
