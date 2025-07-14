@@ -18,6 +18,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "0",
   },
   {
     title: "Configuring DataImpulse proxies in C# and .NET",
@@ -27,6 +28,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "1",
   },
   {
     title: "Finding the Best Browser for 2025",
@@ -36,6 +38,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "2",
   },
   {
     title: "Finding the Best Browser for 2025",
@@ -45,6 +48,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "3",
   },
   {
     title: "Configuring DataImpulse proxies in C# and .NET",
@@ -54,6 +58,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "4",
   },
   {
     title: "Finding the Best Browser for 2025",
@@ -63,6 +68,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "5",
   },
   {
     title: "Finding the Best Browser for 2025",
@@ -72,6 +78,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "6",
   },
   {
     title: "Configuring DataImpulse proxies in C# and .NET",
@@ -81,6 +88,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "7",
   },
   {
     title: "Finding the Best Browser for 2025",
@@ -90,6 +98,7 @@ const posts = [
     tag: "the newest",
     date: "Just now",
     author: " Jennifer R.",
+    slug: "8",
   },
 ];
 
@@ -106,6 +115,7 @@ const BlogPosts = ({ className }: { className?: string }) => {
       <div className="grid grid-cols-3 gap-6">
         {paginatedPosts.map((post, index) => (
           <BlogPost
+            slug={post.slug}
             key={index}
             title={post.title}
             desc={post.desc}

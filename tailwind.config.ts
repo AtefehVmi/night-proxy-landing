@@ -62,6 +62,7 @@ export default {
       fontSize: {
         32: ["32px", { lineHeight: "64px" }],
         13: ["13px", { lineHeight: "26px" }],
+        40: ["40px", { lineHeight: "80px" }],
       },
     },
   },

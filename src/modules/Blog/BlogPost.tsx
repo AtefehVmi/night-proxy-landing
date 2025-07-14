@@ -1,4 +1,5 @@
 import Image, { StaticImageData } from "next/image";
+import Link from "next/link";
 import React from "react";
 
 type Props = {
@@ -9,6 +10,7 @@ type Props = {
   author: string;
   date: string;
   userImage: StaticImageData;
+  slug: string;
 };
 
 const BlogPost: React.FC<Props> = ({
@@ -19,9 +21,13 @@ const BlogPost: React.FC<Props> = ({
   author,
   date,
   userImage,
+  slug,
 }) => {
   return (
-    <div className="bg-background500 rounded-3xl p-5 flex flex-col">
+    <Link
+      href={`/blogs/${slug}`}
+      className="bg-background500 rounded-3xl p-5 flex flex-col"
+    >
       <Image quality={100} priority src={image} alt="" />
 
       <p className="mt-6 rounded-xl p-2.5 bg-background400 w-fit text-white text-xs leading-6">
@@ -44,7 +50,7 @@ const BlogPost: React.FC<Props> = ({
           <p className="text-white text-sm leading-7">{date}</p>
         </div>
       </div>
-    </div>
+    </Link>
   );
 };
 export default BlogPost;

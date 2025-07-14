@@ -59,7 +59,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
               )}
             >
               <Link
-                href={item === "Blog" ? "/blog" : `/#${item.toLowerCase()}`}
+                href={item === "Blog" ? "/blogs" : `/#${item.toLowerCase()}`}
                 className="flex items-center gap-1"
               >
                 {item}

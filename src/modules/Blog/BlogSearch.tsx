@@ -1,7 +1,23 @@
+"use client";
+
 import InputFiled from "@/components/InputFiled/InputFiled";
 import { cn } from "@/utils/cn";
+import { useRouter } from "next/router";
+import { useState } from "react";
 
 const BlogSearch = ({ className }: { className?: string }) => {
+  const router = useRouter();
+  const [search, setSearch] = useState("");
+
+  const handleKeyDown = (event: any) => {
+    if (event.key === "Enter") {
+      router.push({
+        pathname: "/blog/articles",
+        query: { ...router.query, search: search },
+      });
+    }
+  };
+
   return (
     <div className={cn("max-w-[998px] w-full mx-auto", className)}>
       <h1
@@ -18,7 +34,13 @@ const BlogSearch = ({ className }: { className?: string }) => {
       </p>
 
       <div className="mt-12 flex items-center justify-center">
-        <InputFiled placeholder="Search" />
+        <InputFiled
+          type="text"
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          placeholder="Search"
+          onKeyDown={handleKeyDown}
+        />
       </div>
     </div>
   );
