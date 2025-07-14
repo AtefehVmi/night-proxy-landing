@@ -12,7 +12,13 @@ interface ButtonProps {
   disabled?: boolean;
   children?: ReactNode;
   style?: CSSProperties;
-  variant?: "primary" | "filled" | "secondary" | "tertiary" | "primarySmall";
+  variant?:
+    | "primary"
+    | "filled"
+    | "secondary"
+    | "tertiary"
+    | "primarySmall"
+    | "outlined";
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -49,6 +55,8 @@ const Button: React.FC<ButtonProps> = ({
     case "primarySmall":
       variantStyle = `rounded-[12px] p-1 md:p-2 bg-primary font-semibold text-white`;
       break;
+    case "outlined":
+      variantStyle = `border border-white px-2.5 py-2 rounded-md text-white font-semibold text-13`;
     default:
       variantStyle = `${variantStyle} px-4 py-2 bg-gray-200 text-black`; // Default style
       break;

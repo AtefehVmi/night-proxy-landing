@@ -2,7 +2,9 @@ import Footer from "@/components/Footer/Footer";
 import Navbar from "@/components/Navbar/Navbar";
 import BlogPosts from "@/modules/Blog/BlogPosts";
 import BlogSearch from "@/modules/Blog/BlogSearch";
+import DashboardCards from "@/modules/Blog/DashboardCards";
 import NewestBlog from "@/modules/Blog/NewestBlog";
+import SurfTags from "@/modules/Blog/SurfTags";
 
 const Blog = () => {
   return (
@@ -23,10 +25,15 @@ const Blog = () => {
         <BlogSearch className="mt-[140px]" />
         <NewestBlog className="mt-[125px]" />
         <BlogPosts className="mt-[100px]" />
+        <div className="mt-[100px] grid grid-cols-2 gap-6 max-w-[1320px] mx-auto">
+          <DashboardCards />
+          <DashboardCards />
+        </div>
+        <SurfTags className="mt-[100px]" />
       </div>
 
       <div className={`footer`}>
-        <Footer className={"mt-[250px] md:mt-[254px] pb-[58px]"} />
+        <Footer className={"mt-[250px] md:mt-[184px] pb-[58px]"} />
       </div>
     </div>
   );
