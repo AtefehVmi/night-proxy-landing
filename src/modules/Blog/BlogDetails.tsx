@@ -137,7 +137,7 @@ const BlogDetails = ({ className }: { className?: string }) => {
       <div className="grid grid-cols-12 gap-6 mt-16">
         <div className="col-span-9 flex flex-col gap-[18px]">
           <div className="flex flex-col">
-            <div className="pr-[30px]">
+            <div className="pr-[30px] flex flex-col gap-16">
               {blogArticles.map((article, index) => (
                 <div key={index}>
                   <p className="text-white font-semibold text-32">

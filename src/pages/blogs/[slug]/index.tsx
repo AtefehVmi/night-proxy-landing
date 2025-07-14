@@ -1,6 +1,8 @@
 import Footer from "@/components/Footer/Footer";
 import Navbar from "@/components/Navbar/Navbar";
 import BlogDetails from "@/modules/Blog/BlogDetails";
+import DashboardCards from "@/modules/Blog/DashboardCards";
+import RelatedArticles from "@/modules/Blog/RelatedArticles";
 
 const Blog = () => {
   return (
@@ -19,6 +21,11 @@ const Blog = () => {
 
       <div className={`container`}>
         <BlogDetails className="mt-[164px]" />
+        <RelatedArticles className="mt-[90px]" />
+        <div className="mt-[100px] grid grid-cols-2 gap-6 max-w-[1320px] mx-auto">
+          <DashboardCards />
+          <DashboardCards />
+        </div>
       </div>
 
       <div className={`footer`}>
