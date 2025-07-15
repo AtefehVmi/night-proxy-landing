@@ -11,7 +11,7 @@ const InputFiled: React.FC<InputProps> = ({
   ...inputProps
 }) => {
   return (
-    <div className="flex w-[300px] md:w-[400px] lg:w-[510px] h-[52px] md:h-[64px] lg:h-[72px] relative z-10">
+    <div className="flex w-full h-[52px] md:h-[64px] lg:h-[72px] relative z-10">
       <input
         type="text"
         className={`rounded-lg pl-2 md:pl-6 w-full text-bodyGray text-xs md:text-base bg-background1 focus:ring-transparent  ${

@@ -9,12 +9,11 @@ const BlogSearch = ({ className }: { className?: string }) => {
   const router = useRouter();
   const [search, setSearch] = useState("");
 
-  const handleKeyDown = (event: any) => {
+  const handleKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
     if (event.key === "Enter") {
-      router.push({
-        pathname: "/blog/articles",
-        query: { ...router.query, search: search },
-      });
+      const query = new URLSearchParams(window.location.search);
+      query.set("search", search);
+      router.push(`/blogs/results?${query.toString()}`);
     }
   };
 
@@ -33,7 +32,7 @@ const BlogSearch = ({ className }: { className?: string }) => {
         The latest industry news, interviews, technologies, and resources.
       </p>
 
-      <div className="mt-12 flex items-center justify-center">
+      <div className="mt-12 flex items-center justify-center max-w-[648px] mx-auto">
         <InputFiled
           type="text"
           value={search}
