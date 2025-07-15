@@ -11,7 +11,7 @@ const InputFiled: React.FC<InputProps> = ({
   ...inputProps
 }) => {
   return (
-    <div className="flex w-full h-[52px] md:h-[64px] lg:h-[72px] relative z-10">
+    <div className="flex w-full h-16 lg:h-[72px] relative z-10">
       <input
         type="text"
         className={`rounded-lg pl-2 md:pl-6 w-full text-bodyGray text-xs md:text-base bg-background1 focus:ring-transparent  ${
@@ -20,7 +20,7 @@ const InputFiled: React.FC<InputProps> = ({
         placeholder={placeholder}
         {...inputProps}
       />
-      <button className="absolute right-0 top-1/2 -translate-y-1/2 bg-background2 rounded-xl mr-4">
+      <button className="absolute right-0 top-1/2 -translate-y-1/2 bg-background2 rounded-xl mr-2 lg:mr-4">
         <SearchIcon className="m-3" />
       </button>
     </div>

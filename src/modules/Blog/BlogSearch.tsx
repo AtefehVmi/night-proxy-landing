@@ -28,7 +28,7 @@ const BlogSearch = ({ className }: { className?: string }) => {
       >
         Resources and insights
       </h1>
-      <p className="text-lg leading-9 text-white text-center mt-2">
+      <p className="text-base md:text-lg leading-9 text-white text-center mt-2">
         The latest industry news, interviews, technologies, and resources.
       </p>
 

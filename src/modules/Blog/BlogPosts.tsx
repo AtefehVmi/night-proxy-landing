@@ -112,7 +112,7 @@ const BlogPosts = ({ className }: { className?: string }) => {
 
   return (
     <div className={cn("max-w-[1320px] mx-auto", className)}>
-      <div className="grid grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {paginatedPosts.map((post, index) => (
           <BlogPost
             slug={post.slug}

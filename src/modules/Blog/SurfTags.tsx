@@ -13,7 +13,7 @@ const tagLinks = [
 const SurfTags = ({ className }: { className?: string }) => {
   return (
     <div className={cn("max-w-[547px] mx-auto", className)}>
-      <p className="text-white font-semibold text-xl leading-10 text-center">
+      <p className="text-white font-semibold text-lg md:text-xl leading-10 text-center">
         Surfing on Tags
       </p>
 
@@ -27,7 +27,9 @@ const SurfTags = ({ className }: { className?: string }) => {
             )}
             key={tag.name}
           >
-            <p className="text-base leading-8 text-white">{tag.name}</p>
+            <p className="text-sm md:text-base leading-8 text-white">
+              {tag.name}
+            </p>
             <ArrowRightIcon />
           </Link>
         ))}

@@ -34,20 +34,22 @@ const BlogPost: React.FC<Props> = ({
         {tag}
       </p>
 
-      <p className="mt-2.5 text-xl leading-10 text-white font-semibold">
+      <p className="mt-2.5 text-base md:text-xl leading-10 text-white font-semibold">
         {title}
       </p>
 
-      <p className="text-sm leading-7 text-bodyGray grow">{desc}</p>
+      <p className="text-xs md:text-sm leading-7 text-bodyGray grow">{desc}</p>
       <div className="mt-7 flex items-center gap-2">
         <Image src={userImage} alt="" />
 
         <div>
           <div className="flex items-center gap-2">
-            <p className="text-sm leading-7 text-bodyGray">BY :</p>
-            <p className="text-white text-base leading-8">{author}</p>
+            <p className="text-xs md:text-sm leading-7 text-bodyGray">BY :</p>
+            <p className="text-white text-sm md:text-base leading-8">
+              {author}
+            </p>
           </div>
-          <p className="text-white text-sm leading-7">{date}</p>
+          <p className="text-white text-xs md:text-sm leading-7">{date}</p>
         </div>
       </div>
     </Link>

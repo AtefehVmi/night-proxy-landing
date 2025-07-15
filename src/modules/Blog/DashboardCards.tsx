@@ -8,7 +8,7 @@ import Link from "next/link";
 const DashboardCards = () => {
   return (
     <div className="border border-white/10 bg-background2 rounded-3xl relative overflow-hidden z-0">
-      <p className="text-white font-semibold text-2xl text-center mt-10">
+      <p className="text-white font-semibold text-base md:text-2xl text-center mt-10">
         Dashboard Core Proxy
       </p>
 
@@ -26,7 +26,7 @@ const DashboardCards = () => {
         href={"https://dashboard.coreproxy.io"}
         className="flex items-center justify-center absolute bottom-12 left-1/2 -translate-x-1/2 z-20"
       >
-        <button className="border border-white px-2.5 py-2 rounded-md text-white font-semibold text-13 hover:bg-white/5">
+        <button className="border border-white px-2.5 py-2 rounded-md text-white font-semibold text-xs md:text-13 hover:bg-white/5">
           Go to dashboard
         </button>
       </Link>

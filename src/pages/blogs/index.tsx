@@ -9,7 +9,7 @@ import SurfTags from "@/modules/Blog/SurfTags";
 const Blogs = () => {
   return (
     <div
-      className="bg-backgroundMain min-h-screen"
+      className="bg-backgroundMain min-h-screen *:px-6 *:md:px-0"
       style={{
         backgroundImage:
           "url('/img/ellipse6.svg'), url('/img/Stars.svg'), url('/img/MaskGroup.svg'), url('/img/ellipse5.svg'), url('/img/MaskGroup2.svg'), url('/img/MaskGroup1.svg'), url('/img/stars3.svg'), url('/img/stars4.svg'), url('/img/stars5.svg'), url('/img/stars6.svg')",
@@ -25,7 +25,7 @@ const Blogs = () => {
         <BlogSearch className="mt-[140px]" />
         <NewestBlog className="mt-[125px]" />
         <BlogPosts className="mt-[100px]" />
-        <div className="mt-[100px] grid grid-cols-2 gap-6 max-w-[1320px] mx-auto">
+        <div className="mt-[100px] grid grid-cols-1 md:grid-cols-2 gap-6 max-w-[1320px] mx-auto">
           <DashboardCards />
           <DashboardCards />
         </div>

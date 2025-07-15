@@ -6,7 +6,7 @@ import UserImage from "public/img/blog/user.png";
 const NewestBlog = ({ className }: { className?: string }) => {
   return (
     <div className={cn("max-w-[1320px] mx-auto", className)}>
-      <div className="flex items-center gap-7">
+      <div className="flex flex-col lg:flex-row items-center gap-7">
         <Image
           className="flex-1"
           quality={100}
@@ -20,10 +20,10 @@ const NewestBlog = ({ className }: { className?: string }) => {
             the newest
           </div>
 
-          <p className="mt-2.5 text-white font-semibold text-32">
+          <p className="mt-2.5 text-white font-semibold text-base md:text-xl lg:text-32">
             Sneaker proxies: 5 main benefits you need to know about
           </p>
-          <p className="text-bodyGray text-base leading-8">
+          <p className="text-bodyGray text-sm md:text-base leading-8">
             Brand sneaker shoes are valuable because they are limited and give
             you the feeling of uniqueness. However, this very quality makes them
             so hard to...
@@ -32,10 +32,16 @@ const NewestBlog = ({ className }: { className?: string }) => {
             <Image src={UserImage} alt="" />
             <div>
               <div className="flex items-center gap-2">
-                <p className="text-bodyGray text-sm leading-7">BY :</p>
-                <p className="text-white text-base leading-8"> Jennifer R.</p>
+                <p className="text-bodyGray text-xs md:text-sm leading-7">
+                  BY :
+                </p>
+                <p className="text-white text-sm md:text-base leading-8">
+                   Jennifer R.
+                </p>
               </div>
-              <p className="text-white text-base leading-8">Just now</p>
+              <p className="text-white text-sm md:text-base leading-8">
+                Just now
+              </p>
             </div>
           </div>
         </div>
