@@ -102,7 +102,7 @@ const tagLinks = [
 const BlogDetails = ({ className }: { className?: string }) => {
   return (
     <div className={cn("max-w-[1320px] mx-auto", className)}>
-      <h1 className="text-white font-bold text-40">
+      <h1 className="text-white font-bold text-32 md:text-40">
         Sneaker proxies: 5 main benefits you need to know about
       </h1>
       <div className="mt-2.5 flex items-center gap-12">
@@ -134,13 +134,13 @@ const BlogDetails = ({ className }: { className?: string }) => {
         className="mt-10 rounded-3xl"
       />
 
-      <div className="grid grid-cols-12 gap-6 mt-16">
+      <div className="grid md:grid-cols-12 gap-6 mt-16">
         <div className="col-span-9 flex flex-col gap-[18px]">
           <div className="flex flex-col">
-            <div className="pr-[30px] flex flex-col gap-16">
+            <div className="md:pr-[30px] flex flex-col gap-16">
               {blogArticles.map((article, index) => (
                 <div key={index}>
-                  <p className="text-white font-semibold text-32">
+                  <p className="text-white font-semibold text-2xl md:text-32">
                     {article.title}
                   </p>
                   <p className="mt-4 text-base leading-8 text-white">

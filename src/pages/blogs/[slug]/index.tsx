@@ -7,7 +7,7 @@ import RelatedArticles from "@/modules/Blog/RelatedArticles";
 const Blog = () => {
   return (
     <div
-      className="bg-backgroundMain min-h-screen"
+      className="bg-backgroundMain min-h-screen *:px-6 *:md:px-0"
       style={{
         backgroundImage:
           "url('/img/ellipse6.svg'), url('/img/Stars.svg'), url('/img/MaskGroup.svg'), url('/img/ellipse5.svg'), url('/img/MaskGroup2.svg'), url('/img/MaskGroup1.svg'), url('/img/stars3.svg'), url('/img/stars4.svg'), url('/img/stars5.svg'), url('/img/stars6.svg')",
@@ -20,9 +20,9 @@ const Blog = () => {
       <Navbar className={"2xl:px-[300px]"} />
 
       <div className={`container`}>
-        <BlogDetails className="mt-[164px]" />
+        <BlogDetails className="mt-[100px] md:mt-[164px]" />
         <RelatedArticles className="mt-[90px]" />
-        <div className="mt-[100px] grid grid-cols-2 gap-6 max-w-[1320px] mx-auto">
+        <div className="mt-[100px] grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-[1320px] mx-auto">
           <DashboardCards />
           <DashboardCards />
         </div>

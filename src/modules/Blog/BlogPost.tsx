@@ -28,7 +28,13 @@ const BlogPost: React.FC<Props> = ({
       href={`/blogs/${slug}`}
       className="bg-background500 rounded-3xl p-5 flex flex-col"
     >
-      <Image quality={100} priority src={image} alt="" />
+      <Image
+        className="w-full h-auto"
+        quality={100}
+        priority
+        src={image}
+        alt=""
+      />
 
       <p className="mt-6 rounded-xl p-2.5 bg-background400 w-fit text-white text-xs leading-6">
         {tag}

@@ -182,7 +182,7 @@ const ResultsPage = ({ className }: { className?: string }) => {
           onKeyDown={handleKeyDown}
         />
 
-        <div className="mt-7 flex items-center justify-between">
+        <div className="mt-7 flex flex-col md:flex-row md:items-center justify-between">
           <div className="flex items-center gap-2">
             <p className="text-bodyGray text-sm leading-7">
               Showing result for:
@@ -199,7 +199,7 @@ const ResultsPage = ({ className }: { className?: string }) => {
         </div>
       </div>
 
-      <div className="mt-7 flex items-center gap-6 max-w-fit mx-auto">
+      <div className="mt-7 flex flex-wrap whitespace-nowrap items-center gap-6 max-w-fit mx-auto">
         {categories.map((category) => {
           const isActive = category === categoryQuery;
 
@@ -214,13 +214,15 @@ const ResultsPage = ({ className }: { className?: string }) => {
                   : "bg-background500 text-white"
               )}
             >
-              <p className="font-semibold text-lg leading-9">{category}</p>
+              <p className="font-semibold text-sm md:text-lg leading-9">
+                {category}
+              </p>
             </button>
           );
         })}
       </div>
 
-      <div className="grid grid-cols-3 gap-6 mt-[100px]">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-[100px]">
         {paginatedPosts.map((post, index) => (
           <BlogPost
             slug={post.slug}
