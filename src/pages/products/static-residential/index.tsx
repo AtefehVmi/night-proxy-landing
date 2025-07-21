@@ -6,7 +6,7 @@ import Hero from "@/modules/Products/Hero";
 import Locations from "@/modules/Products/Locations";
 import PricingPackage from "@/modules/Products/PricingPackage";
 import WhatIsProxy from "@/modules/Products/WhatIsProxy";
-import HeroImage from "public/img/products/datacenter-hero.png";
+import HeroImage from "public/img/products/static-resi-hero.png";
 
 const ResidentialPage = () => {
   return (
@@ -26,9 +26,9 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Experience Speed and Power"
-          heading="with Limitless Datacenter Proxies."
-          desc="Datacenter proxies are known for their high-speed connections due to powerful data center infrastructure."
+          title="Static Residential Proxies:"
+          heading="Say Goodbye to Blocks and Restrictions."
+          desc="Perfect for market research, ad testing, and social media management — go undetected every time."
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
@@ -37,12 +37,13 @@ const ResidentialPage = () => {
         <WhatIsProxy
           className="mt-[220px]"
           stats={{ country: 1000, users: 8, ips: 4 }}
-          title="What is a Data Center Proxy"
-          desc="A datacenter proxy is a type of proxy server that routes your internet traffic through IP addresses provided by third-party data centers rather than residential Internet Service Providers (ISPs). These proxies do not link to real physical locations or household devices, making them faster and more cost-effective compared to residential proxies."
+          title="What is a Static Residential Proxy"
+          desc="Sticky residential IPs from real devices, ideal for long sessions, account management, and stable connections without rotation."
         />
 
         <PricingPackage
-          label="Pricing Package Data Center"
+          name="static_residential"
+          label="Pricing Package Static Residential"
           features={[
             "Unlimited traffic",
             "Unlimited traffic",

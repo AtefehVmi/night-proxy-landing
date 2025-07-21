@@ -6,7 +6,7 @@ import Hero from "@/modules/Products/Hero";
 import Locations from "@/modules/Products/Locations";
 import PricingPackage from "@/modules/Products/PricingPackage";
 import WhatIsProxy from "@/modules/Products/WhatIsProxy";
-import HeroImage from "public/img/products/residential-hero.png";
+import HeroImage from "public/img/products/rotating-hero.png";
 
 const ResidentialPage = () => {
   return (
@@ -26,7 +26,7 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Access the Web Freely: "
+          title="Rotating Residential Proxies "
           heading="Say Goodbye to Blocks and Restrictions."
           desc="Perfect for market research, ad testing, and social media management — go undetected every time."
           href=""
@@ -37,12 +37,13 @@ const ResidentialPage = () => {
         <WhatIsProxy
           className="mt-[220px]"
           stats={{ country: 1000, users: 8, ips: 4 }}
-          title="What is a Residential Proxy"
-          desc="A residential proxy is an intermediary server that routes internet traffic through an IP address tied to a real physical location provided by an Internet Service Provider (ISP), rather than a data center. These IP addresses are assigned to actual households, making the traffic appear as though it originates from a legitimate residential user."
+          title="What is a Rotating Residential Proxy"
+          desc='"Rotating residential" typically refers to a residency or living arrangement that changes locations on a scheduled basis, often used in certain professions, programs, or contexts.'
         />
 
         <PricingPackage
-          label="Pricing Package Residentials"
+          name="presidential"
+          label="Pricing Package Rotating Residential"
           features={[
             "Unlimited traffic",
             "Unlimited traffic",

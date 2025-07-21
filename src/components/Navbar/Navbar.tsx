@@ -19,7 +19,7 @@ interface NavbarProps {
   className?: string;
 }
 
-const navbarItems = ["Products", "Pricing", "FAQ"];
+const navbarItems = ["Products", "Pricing", "Blog", "FAQ"];
 
 const Navbar: React.FC<NavbarProps> = ({ className }) => {
   const { isDesktopScreen } = useScreenContext();
@@ -44,7 +44,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
         {navbarItems.map((item, index) => {
           const isRouteActive =
             item === "Products"
-              ? pathname.startsWith("/products")
+              ? pathname && pathname.includes("products")
               : pathname === `/#${item.toLowerCase()}`;
 
           return (
@@ -59,7 +59,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
               )}
             >
               <Link
-                href={`/#${item.toLowerCase()}`}
+                href={item === "Blog" ? "/blogs" : `/#${item.toLowerCase()}`}
                 className="flex items-center gap-1"
               >
                 {item}

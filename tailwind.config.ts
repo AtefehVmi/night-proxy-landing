@@ -35,6 +35,14 @@ export default {
           "radial-gradient( rgba(0, 82, 242, 0.15) 0%, rgba(0, 0, 0, 0), rgba(45, 46, 50, 0) 100%)",
         "linear-gradient":
           "linear-gradient(0deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.03)),linear-gradient(-236.21deg, #0052F2 3.88%, rgba(255, 255, 255, 0) 34.67%, rgba(255, 255, 255, 0) 34.67%)",
+        "blog-gradient":
+          "linear-gradient(0deg, rgba(4, 10, 32, 0.95) 41.45%, rgba(4, 10, 32, 0) 96.68%)",
+        "custom-radial": `radial-gradient(
+          35.86% 47.32% at 63.97% 52.15%,
+          rgba(0, 82, 242, 0.27) 40.93%,
+          rgba(0, 0, 0, 0) 100%,
+          rgba(45, 46, 50, 0) 100%
+        )`,
       },
       boxShadow: {
         "range-thumb": "0px 4px 16px 0px #10182824",
@@ -53,6 +61,8 @@ export default {
       margin: { 30: "30px" },
       fontSize: {
         32: ["32px", { lineHeight: "64px" }],
+        13: ["13px", { lineHeight: "26px" }],
+        40: ["40px", { lineHeight: "80px" }],
       },
     },
   },

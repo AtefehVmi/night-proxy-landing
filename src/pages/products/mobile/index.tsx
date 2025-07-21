@@ -43,6 +43,7 @@ const ResidentialPage = () => {
 
         <PricingPackage
           label="Pricing Package Mobile"
+          name="mobile"
           features={[
             "Unlimited traffic",
             "Unlimited traffic",

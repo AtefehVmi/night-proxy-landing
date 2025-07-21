@@ -1,29 +1,28 @@
-import Button from "../Button/Button";
+import React from "react";
+import SearchIcon from "public/img/icons/search.svg";
 
-interface InputProps {
-  placeholder: string;
+interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   buttonText?: string;
-  //   onButtonClick: () => void;
 }
 
-const InputFiled: React.FC<InputProps> = (props) => {
-  const { placeholder, buttonText } = props;
-
+const InputFiled: React.FC<InputProps> = ({
+  placeholder,
+  className,
+  ...inputProps
+}) => {
   return (
-    <div className="flex w-[300px] md:w-[400px] lg:w-[510px] h-[52px] md:h-[64px] lg:h-[72px] relative">
+    <div className="flex w-full h-16 lg:h-[72px] relative z-10">
       <input
         type="text"
-        className="rounded-lg pl-2 md:pl-6 w-full text-bodyGray text-xs md:text-base opacity-[50%] bg-background2"
+        className={`rounded-lg pl-2 md:pl-6 w-full text-bodyGray text-xs md:text-base bg-background1 focus:ring-transparent  ${
+          className || ""
+        }`}
         placeholder={placeholder}
+        {...inputProps}
       />
-      <div className="absolute right-0">
-        <Button
-          className="whitespace-nowrap m-1 md:m-2 lg:m-3"
-          variant="primary"
-        >
-          {buttonText}
-        </Button>
-      </div>
+      <button className="absolute right-0 top-1/2 -translate-y-1/2 bg-background2 rounded-xl mr-2 lg:mr-4">
+        <SearchIcon className="m-3" />
+      </button>
     </div>
   );
 };
