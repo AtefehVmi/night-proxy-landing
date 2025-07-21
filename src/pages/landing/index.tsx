@@ -8,6 +8,7 @@ import Footer from "@/components/Footer/Footer";
 import PricingProxy from "@/modules/DashboardPage/PricingProxy/PricingProxy";
 import Hero from "@/modules/DashboardPage/Hero/Hero";
 import WhyCoreProxy from "@/modules/DashboardPage/WhyCoreProxy/WhyCoreProxy";
+import ReferrerStore from "@/modules/ReferrerStore";
 
 const Landing = () => {
   return (
@@ -22,6 +23,7 @@ const Landing = () => {
           "no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat",
       }}
     >
+      <ReferrerStore />
       <Navbar className={"2xl:px-[300px]"} />
       <div className={`container`}>
         <Hero className={"mt-[60px] md:mt-[164px]"} />
