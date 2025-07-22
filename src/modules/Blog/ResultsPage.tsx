@@ -2,8 +2,7 @@
 
 import InputFiled from "@/components/InputFiled/InputFiled";
 import { cn } from "@/utils/cn";
-import { useSearchParams } from "next/navigation";
-import { useRouter } from "next/router";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useState, useEffect } from "react";
 import FirstBlogImage from "public/img/blog/blog-shield.png";
 import SecondBlogImage from "public/img/blog/blog-cart.png";
@@ -115,15 +114,18 @@ const categories = [
 
 const ResultsPage = ({ className }: { className?: string }) => {
   const router = useRouter();
-  const params = useSearchParams();
+  const searchParams = useSearchParams();
 
   const [search, setSearch] = useState("");
 
-  const searchQuery = (router.query.search as string) || "";
-  const categoryQuery = (params.get("category") as string) || "All Categories";
+  const searchQuery = searchParams.get("search") || "";
+  const categoryQuery = searchParams.get("category") || "All Categories";
+  const limit = parseInt(searchParams.get("limit") || "6", 10);
+  const offset = parseInt(searchParams.get("offset") || "0", 10);
 
-  const limit = parseInt(params.get("limit") || "6", 10);
-  const offset = parseInt(params.get("offset") || "0", 10);
+  useEffect(() => {
+    setSearch(searchQuery);
+  }, [searchQuery]);
 
   const filteredPosts = posts.filter((post) => {
     const query = searchQuery.toLowerCase();
@@ -138,38 +140,38 @@ const ResultsPage = ({ className }: { className?: string }) => {
 
   const paginatedPosts = filteredPosts.slice(offset, offset + limit);
 
+  const updateParams = (newParams: Record<string, string | undefined>) => {
+    const params = new URLSearchParams(searchParams.toString());
+
+    Object.entries(newParams).forEach(([key, value]) => {
+      if (value === undefined || value === "") {
+        params.delete(key);
+      } else {
+        params.set(key, value);
+      }
+    });
+
+    router.push(`/blogs/results?${params.toString()}`);
+  };
+
   const handleKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
     if (event.key === "Enter") {
-      router.push({
-        pathname: "/blogs/results",
-        query: {
-          ...router.query,
-          search,
-          category:
-            categoryQuery !== "All Categories" ? categoryQuery : undefined,
-          offset: 0,
-        },
+      updateParams({
+        search,
+        offset: "0",
+        category:
+          categoryQuery !== "All Categories" ? categoryQuery : undefined,
       });
     }
   };
 
   const handleCategoryClick = (category: string) => {
-    router.push({
-      pathname: "/blogs/results",
-      query: {
-        ...router.query,
-        category: category !== "All Categories" ? category : undefined,
-        search: searchQuery || undefined,
-        offset: 0,
-      },
+    updateParams({
+      category: category !== "All Categories" ? category : undefined,
+      search: searchQuery || undefined,
+      offset: "0",
     });
   };
-
-  useEffect(() => {
-    if (searchQuery) {
-      setSearch(searchQuery);
-    }
-  }, [searchQuery]);
 
   return (
     <div className={cn(className, "max-w-[1320px] mx-auto")}>

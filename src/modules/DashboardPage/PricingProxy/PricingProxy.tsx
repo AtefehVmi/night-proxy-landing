@@ -1,3 +1,5 @@
+"use client";
+
 import DatabaseIcon from "@/components/icons/DatabaseIcon";
 import HomeIcon from "@/components/icons/HomeIcon";
 import HomeIcon2 from "public/img/icons/home-location-alt.svg";

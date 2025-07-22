@@ -1,3 +1,5 @@
+"use client";
+
 import CheckIcon from "public/img/icons/check.svg";
 
 import { useEffect, useState } from "react";
