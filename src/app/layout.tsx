@@ -1,3 +1,4 @@
+import ClientCookiesProvider from "@/components/ClientCookiesProvider";
 import { ScreenProvider } from "@/contexts/ScreenContext";
 import "@/styles/globals.css";
 import { Suspense } from "react";
@@ -47,7 +48,9 @@ export default function RootLayout({
       </head>
       <body>
         <Suspense>
-          <ScreenProvider>{children}</ScreenProvider>
+          <ClientCookiesProvider>
+            <ScreenProvider>{children}</ScreenProvider>
+          </ClientCookiesProvider>
         </Suspense>
       </body>
     </html>
