@@ -26,9 +26,9 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Rotating Residential Proxies "
-          heading="Say Goodbye to Blocks and Restrictions."
-          desc="Perfect for market research, ad testing, and social media management — go undetected every time."
+          title="Rotating Residential Proxies"
+          heading="Get Access to 120M+ IPs with the most affordable prices"
+          desc="Real Residential IPs spanning across more than 195 countries with reliable uptime and the highest speeds."
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
@@ -36,23 +36,21 @@ const ResidentialPage = () => {
         <Locations className="mt-[228px]" />
         <WhatIsProxy
           className="mt-[220px]"
-          stats={{ country: 1000, users: 8, ips: 4 }}
-          title="What is a Rotating Residential Proxy"
-          desc='"Rotating residential" typically refers to a residency or living arrangement that changes locations on a scheduled basis, often used in certain professions, programs, or contexts.'
+          stats={{ country: 195, users: 8, ips: 120 }}
+          title="Use Cases of Rotating Residential Proxy"
+          desc="Rotating Residential proxies are best for when you need real residential IPs and a diverse pool of IPs. They are typically best for uses such as social media management, web scraping, and etc. Our proxies offer the best speeds & low block rate for all your use cases."
         />
 
         <PricingPackage
           name="presidential"
           label="Pricing Package Rotating Residential"
           features={[
-            "Unlimited traffic",
-            "Unlimited traffic",
+            "Unlimited Sessions",
             "99.9% uptime",
             "Premium ISP providers",
             "SOCKS5 supported",
-            "Dedicated",
-            "Dedicated",
-            "API access",
+            "195+ Countries",
+            "State/City Targetting",
           ]}
           className="mt-[220px]"
         />

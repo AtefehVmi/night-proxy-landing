@@ -40,7 +40,11 @@ const Hero: React.FC<HeroProps> = ({
               textShadow:
                 "0 0 2px rgba(200, 208, 237, 0.8), 0 0 5px rgba(255, 255, 255, 0.6), 0 0 7px rgba(255, 255, 255, 0.4)",
             }}
-            className="text-base md:text-2xl lg:text-[32px] bg-gradient-to-tr from-primary via-white to-white/50 bg-clip-text leading-normal md:leading-[64px] font-semibold font-montserrat glow text-transparent"
+            className={cn(
+              "pt-2",
+              "text-base md:text-2xl lg:text-[32px] leading-normal md:leading-[45px] font-semibold font-montserrat",
+              "bg-gradient-to-tr from-primary via-white to-white/50 bg-clip-text glow text-transparent"
+            )}
           >
             {heading}
           </p>
@@ -49,7 +53,7 @@ const Hero: React.FC<HeroProps> = ({
             {desc}
           </p>
 
-          <Link href={href}>
+          <Link href={href} className="flex w-fit">
             <Button className="mt-30" variant="primary">
               Get Started Now
             </Button>

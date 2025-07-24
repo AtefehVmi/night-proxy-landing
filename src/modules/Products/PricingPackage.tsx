@@ -33,7 +33,6 @@ const PricingPackage: React.FC<PricingPackageProps> = ({
   };
 
   const { data } = useFetch(getPricings, true);
-  console.log(data);
 
   useEffect(() => {
     if (!data || !name) return;

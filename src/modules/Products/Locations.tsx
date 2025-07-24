@@ -33,12 +33,11 @@ const Locations = ({ className }: { className?: string }) => {
     <div className={cn("max-w-[1320px] mx-auto px-6 lg:px-0", className)}>
       <div className="max-w-[730px] mx-auto">
         <p className="text-sm md:text-32 font-semibold text-white text-center font-montserrat">
-          Top Proxy Locations
+          Target 195+ Countries
         </p>
         <p className="mt-4 text-xs md:text-base md:leading-8 text-bodyGray text-center font-montserrat">
-          Utilize one of the market&apos;s most reliable and largest proxy
-          services, covering 195 countries globally, as well as collect public
-          data block-free with AI-based Web Unblocker.
+          With more than 195 countries and city/state targetting supported in
+          our rotating residential proxies, get the most out of every request!
         </p>
       </div>
 

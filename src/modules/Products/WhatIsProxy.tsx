@@ -30,7 +30,7 @@ const WhatIsProxy: React.FC<Props> = ({ className, title, desc, stats }) => {
           <div className="flex items-center md:gap-[70px] justify-between md:justify-evenly">
             <div className="flex flex-col items-center">
               <p className="text-white font-montserrat font-semibold text-sm md:text-2xl whitespace-nowrap">
-                +{stats.country} K
+                +{stats.country}
               </p>
               <p className="text-xs leading-8 text-bodyGray font-montserrat">
                 Country
