@@ -2,7 +2,7 @@
 
 import InputFiled from "@/components/InputFiled/InputFiled";
 import { cn } from "@/utils/cn";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 const BlogSearch = ({ className }: { className?: string }) => {

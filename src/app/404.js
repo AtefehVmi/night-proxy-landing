@@ -1,7 +1,5 @@
 import Link from "next/link";
 
-// import style from "src/styles/404.module.css";
-
 export default function Custom404() {
   return (
     <div className={`h-screen`}>

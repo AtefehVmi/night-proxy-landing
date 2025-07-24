@@ -1,3 +1,5 @@
+"use client";
+
 import DatabaseIcon from "@/components/icons/DatabaseIcon";
 import HomeIcon from "@/components/icons/HomeIcon";
 import HomeIcon2 from "public/img/icons/home-location-alt.svg";
@@ -13,6 +15,7 @@ import Link from "next/link";
 import Button from "@/components/Button/Button";
 import DurationRange from "./Ranges/DurationRange";
 import QuantityRange from "./Ranges/QuantityRange";
+import Loader from "@/components/Loader/Loader";
 
 interface PricingProxyProps {
   className?: string;
@@ -87,7 +90,7 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
     setSelectedDurationIndex(values[0]);
   };
 
-  const { data } = useFetch(getPricings, true);
+  const { data, loading } = useFetch(getPricings, true);
 
   const activefeatures = pricingTabs[activeTab].plan.feature;
 
@@ -238,14 +241,18 @@ const PricingProxy: React.FC<PricingProxyProps> = ({ className }) => {
                   <p className="text-bodyGray text-sm font-normal leading-[28px] font-montserrat">
                     Total Price
                   </p>
-                  <p className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px]">
+                  <div className="text-white font-semibold font-montserrat text-base md:text-lg leading-[36px] flex">
                     $
-                    {isDurationBased
-                      ? activeProduct?.plans?.[selectedDurationIndex]?.price
-                      : (
-                          activeProduct?.plans?.[0]?.price * gigRange[0]
-                        ).toFixed(2)}
-                  </p>
+                    {loading ? (
+                      <Loader />
+                    ) : isDurationBased ? (
+                      activeProduct?.plans?.[selectedDurationIndex]?.price
+                    ) : (
+                      (activeProduct?.plans?.[0]?.price * gigRange[0]).toFixed(
+                        2
+                      )
+                    )}
+                  </div>
                 </div>
               </div>
               <Link href={"https://dashboard.coreproxy.io"} className="w-full">

@@ -1,3 +1,5 @@
+"use client";
+
 import React, { createContext, useEffect, useState, useContext } from "react";
 
 const ScreenContext = createContext();
@@ -28,7 +30,7 @@ export const ScreenProvider = (props) => {
       value={{
         isDesktopScreen,
         setIsDesktopScreen,
-        screenSize
+        screenSize,
       }}
       {...props}
     />
