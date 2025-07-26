@@ -3,12 +3,14 @@
 import { cn } from "@/utils/cn";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useState, useRef, useEffect } from "react";
 import RotatingResiIcon from "public/img/dropdown/home-location-alt.svg";
 import StaticResiIcon from "public/img/dropdown/archive.svg";
 import UnlimitedResiIcon from "public/img/dropdown/marker-time.svg";
 import RotatingDataIcon from "public/img/dropdown/database.svg";
 import StaticDataIcon from "public/img/dropdown/network.svg";
 import MobileIcon from "public/img/dropdown/mobile-button.svg";
+import ArrowIcon from "public/img/icons/arrow-small-right.svg";
 
 const productItems = [
   {
@@ -41,31 +43,92 @@ const productItems = [
 
 const ProductsDropdown = ({ className }: { className?: string }) => {
   const pathname = usePathname();
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const gridRef = useRef<HTMLDivElement>(null);
+  const [gridHeight, setGridHeight] = useState(0);
+
+  useEffect(() => {
+    if (gridRef.current) {
+      setGridHeight(gridRef.current.offsetHeight);
+    }
+  }, []);
 
   return (
     <div className={cn(className, "z-30")}>
-      <div className="bg-backgroundMain rounded-2xl border border-background200 mt-4">
-        <div className="flex flex-col *:py-2 *:pl-4 w-[280px] *:rounded-2xl">
-          {productItems.map((product) => {
-            const isActive = pathname.startsWith(product.href);
-            return (
-              <Link
-                key={product.name}
-                href={product.href}
-                className={cn(
-                  "hover:bg-background500 transition-colors text-sm leading-7 *:hover:text-white",
-                  isActive
-                    ? "bg-background500 *:text-white font-medium"
-                    : "*:text-backgroundGrey"
-                )}
-              >
-                <div className="flex items-center gap-2">
-                  <product.icon />
-                  {product.name}
-                </div>
-              </Link>
-            );
-          })}
+      <div className="bg-backgroundMain rounded-xl mt-4 px-5 py-[18px]">
+        <div className="pb-4 border-b border-background1 flex items-center gap-2">
+          <p className="text-white text-sm font-semibold leading-7">
+            Residential Proxy
+          </p>
+          <p className="text-xs text-background200">&</p>
+          <p className="text-white text-sm font-semibold leading-7">
+            Proxy Services
+          </p>
+        </div>
+
+        <div className="relative mt-4 w-[696px]">
+          <div
+            className="absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-[1px] bg-background500"
+            style={{ height: gridHeight }}
+          />
+
+          <div ref={gridRef} className="grid grid-cols-2 gap-4 *:rounded-2xl">
+            {productItems.map((product, i) => {
+              const isActive = pathname.startsWith(product.href);
+              const isHovered = hoveredIndex === i;
+
+              return (
+                <Link
+                  key={product.name}
+                  href={product.href}
+                  onMouseEnter={() => setHoveredIndex(i)}
+                  onMouseLeave={() => setHoveredIndex(null)}
+                  className={cn(
+                    "relative block rounded-2xl",
+                    isActive
+                      ? "bg-background500 font-medium text-white"
+                      : "text-backgroundGrey"
+                  )}
+                >
+                  <div className="flex items-center justify-between py-1.5">
+                    <div className="flex items-center gap-2 relative">
+                      <div
+                        style={{
+                          background: "#0052F252",
+                          backdropFilter: "blur(12px)",
+                          boxShadow: "0 0 10px 3px #0052F2cc",
+                        }}
+                        className={cn(
+                          "h-1.5 w-5 z-10 rounded-full absolute bottom-1 left-2 transition-opacity duration-200",
+                          isHovered ? "opacity-75" : "opacity-0"
+                        )}
+                      />
+
+                      <div
+                        className={cn(
+                          "rounded z-30",
+                          isHovered ? "bg-background400" : "bg-background1"
+                        )}
+                      >
+                        <product.icon className="m-3" />
+                      </div>
+
+                      <div>
+                        <p className="text-gray_300 text-base">
+                          {product.name}
+                        </p>
+                        <p className="text-xs text-gray_600">
+                          45+ Residential IPS in 120 Country
+                        </p>
+                      </div>
+                    </div>
+
+                    {isHovered && <ArrowIcon />}
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
         </div>
       </div>
     </div>

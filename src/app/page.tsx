@@ -1,3 +1,5 @@
+"use client";
+
 import Navbar from "@/components/Navbar/Navbar";
 import Statistics from "@/modules/DashboardPage/Statistics/Statistics";
 import IntroProxy from "@/modules/DashboardPage/IntroProxy/IntroProxy";

@@ -6,7 +6,6 @@ import { useScreenContext } from "@/contexts/ScreenContext";
 import Button from "@/components/Button/Button";
 import HamburgerMenu from "@/components/HamburgerMenu/HamburgerMenu";
 import ProductsDropdown from "./ProductsDropdown";
-import style from "./Navbar.module.css";
 
 import MenuIcon from "public/img/icons/bars-sort.svg?url";
 import FullLogo from "public/img/logo/logo_full.png";
@@ -54,8 +53,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
               onMouseLeave={() => setHoveredTab(null)}
               className={cn(
                 "relative group cursor-pointer hover:text-white",
-                isRouteActive ? "text-white" : "text-bodyGray",
-                item === "Products" && style.li
+                isRouteActive ? "text-white" : "text-bodyGray"
               )}
             >
               <Link
@@ -67,8 +65,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
                   <AngleDownIcon
                     className={cn(
                       "transition-transform duration-300",
-                      isRouteActive ? "text-white" : "text-bodyGray",
-                      style.arrow
+                      isRouteActive ? "text-white" : "text-bodyGray"
                     )}
                   />
                 )}
@@ -82,9 +79,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
               />
 
               {item === "Products" && showDropdown && (
-                <ProductsDropdown
-                  className={cn("absolute top-7 -left-4", style.productMenu)}
-                />
+                <ProductsDropdown className={cn("absolute top-7 -left-4")} />
               )}
             </li>
           );

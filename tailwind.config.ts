@@ -26,6 +26,8 @@ export default {
         background200: "#404556",
         accentMain: "#F90044",
         textHero: "#FFFFFF7A",
+        gray_300: "#D4E3E9",
+        gray_600: "#72899D",
       },
       backgroundImage: {
         "diamond-gradient": "linear-gradient(to right, #FFFFFF, #FFFFFF00)",
