@@ -9,10 +9,12 @@ export interface ProxyCardsProps {
   title?: string;
   children?: React.ReactNode;
   subtitle?: string;
+  price?: string;
+  unit?: string;
 }
 
 const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
-  const { icon, title, children } = props;
+  const { icon, title, children, price, unit } = props;
   return (
     <Link
       href={"https://dashboard.coreproxy.io"}
@@ -21,7 +23,7 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
         "hover:shadow-cart cursor-pointer"
       )}
     >
-      <header className="flex items-center gap-3">
+      <header className="flex items-center justify-between">
         {icon && (
           <div className="flex min-h-[50px] min-w-[50px] md:min-h-16 md:min-w-16 items-center justify-center rounded-full bg-background2 border border-background400">
             {React.cloneElement(icon, {
@@ -29,6 +31,18 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
             })}
           </div>
         )}
+
+        <div
+          className="relative inline-block rounded-full p-[1px]"
+          style={{
+            background:
+              "linear-gradient(72.63deg, rgba(0,82,242,0.32) 22.46%, rgba(255,255,255,0.48) 63.6%, rgba(255,255,255,0.32) 80.07%)",
+          }}
+        >
+          <div className="bg-background1 rounded-full px-2.5 py-[5px] text-xs text-white">
+            from ${price} / {unit}
+          </div>
+        </div>
       </header>
       <p className="text-white whitespace-nowrap font-semibold font-montserrat text-sm md:text-base md:leading-[36px] mt-6">
         {title}
