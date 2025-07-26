@@ -85,9 +85,7 @@ const ProductsDropdown = ({ className }: { className?: string }) => {
                   onMouseLeave={() => setHoveredIndex(null)}
                   className={cn(
                     "relative block rounded-2xl",
-                    isActive
-                      ? "bg-background500 font-medium text-white"
-                      : "text-backgroundGrey"
+                    isActive ? "font-medium text-white" : "text-backgroundGrey"
                   )}
                 >
                   <div className="flex items-center justify-between py-1.5">
@@ -100,14 +98,16 @@ const ProductsDropdown = ({ className }: { className?: string }) => {
                         }}
                         className={cn(
                           "h-1.5 w-5 z-10 rounded-full absolute bottom-1 left-2 transition-opacity duration-200",
-                          isHovered ? "opacity-75" : "opacity-0"
+                          isHovered || isActive ? "opacity-75" : "opacity-0"
                         )}
                       />
 
                       <div
                         className={cn(
                           "rounded z-30",
-                          isHovered ? "bg-background400" : "bg-background1"
+                          isHovered || isActive
+                            ? "bg-background400"
+                            : "bg-background1"
                         )}
                       >
                         <product.icon className="m-3" />
@@ -123,7 +123,7 @@ const ProductsDropdown = ({ className }: { className?: string }) => {
                       </div>
                     </div>
 
-                    {isHovered && <ArrowIcon />}
+                    {(isHovered || isActive) && <ArrowIcon />}
                   </div>
                 </Link>
               );
