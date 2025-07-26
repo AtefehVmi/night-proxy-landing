@@ -49,6 +49,7 @@ export default {
       boxShadow: {
         "range-thumb": "0px 4px 16px 0px #10182824",
         "shadow-glow": "0px 0px 5px #FFFFFF, 0px 0px 25px #FFFFFF7A",
+        cart: "0px 12px 64px 0px #010204",
       },
       fontFamily: {
         montserrat: ["Montserrat", "sans-serif"],
