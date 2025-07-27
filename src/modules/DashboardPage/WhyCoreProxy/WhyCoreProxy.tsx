@@ -215,8 +215,6 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
               <p className="text-white font-montserrat font-semibold text-sm md:text-xl xl:text-2xl leading-7 md:leading-[48px]">
                 Configure Proxies With Ease
               </p>
-
-              <Button variant={"secondary"}>Read the docs</Button>
             </div>
 
             <Image

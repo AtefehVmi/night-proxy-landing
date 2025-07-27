@@ -14,7 +14,6 @@ interface IntroProxyProps {
 }
 const IntroProxy: React.FC<IntroProxyProps> = ({ className }) => {
   const { data } = useFetch(getPricings, true);
-  console.log(data);
 
   return (
     <div

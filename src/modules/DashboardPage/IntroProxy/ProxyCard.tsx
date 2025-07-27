@@ -20,7 +20,7 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
       href={"https://dashboard.coreproxy.io"}
       className={cn(
         "group overflow-hidden relative rounded-xl p-6 bg-background1",
-        "hover:shadow-cart cursor-pointer"
+        "hover:shadow-cart cursor-pointer transition duration-500"
       )}
     >
       <header className="flex items-center justify-between">
