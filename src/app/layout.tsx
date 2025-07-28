@@ -1,9 +1,10 @@
 import ClientCookiesProvider from "@/components/ClientCookiesProvider";
 import { ScreenProvider } from "@/contexts/ScreenContext";
 import "@/styles/globals.css";
+import { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "CoreProxy | High Quality Residential, Affordable Pricings",
   description:
     "130M+ IPs across 195+ Countries with 6 different types of proxies to cover all your needs. Scrape away without restrictions.",
@@ -12,7 +13,6 @@ export const metadata = {
     description:
       "130M+ IPs across 195+ Countries with 6 different types of proxies to cover all your needs. Scrape away without restrictions.",
   },
-  themeColor: "#0052F2",
   icons: {
     icon: [
       { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
@@ -24,6 +24,10 @@ export const metadata = {
   other: {
     heleket: "b1cbf74b",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0052F2",
 };
 
 export default function RootLayout({
