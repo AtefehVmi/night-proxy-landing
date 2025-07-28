@@ -1,31 +1,32 @@
 import USFlag from "public/img/flags/united-states.svg?url";
-import SwedenFlag from "public/img/flags/sweden.svg?url";
 import SKoreaFlag from "public/img/flags/south-korea.svg?url";
 import RussiaFlag from "public/img/flags/russia.svg?url";
-import EnglandFlag from "public/img/flags/england.svg?url";
 import JapanFlag from "public/img/flags/japan.svg?url";
 import GermanyFlag from "public/img/flags/germany.svg?url";
 import TurkeyFlag from "public/img/flags/turkey.svg?url";
-import MexicoFlag from "public/img/flags/mexico.svg?url";
-import IcelandFlag from "public/img/flags/iceland.svg?url";
 import IrelnadFlag from "public/img/flags/ireland.svg?url";
 import GreeceFlag from "public/img/flags/greece.svg?url";
+import CanadaFlag from "public/img/flags/canada.svg?url";
+import ItalyFlag from "public/img/flags/italy.svg?url";
+import FranceFlag from "public/img/flags/france.svg?url";
+import UkFlag from "public/img/flags/uk.svg?url";
+
 import { cn } from "@/utils/cn";
 import Image from "next/image";
 
 const countries = [
   { name: "United States", ips: 2316791, flag: USFlag },
-  { name: "Sweden", ips: 234345876, flag: SwedenFlag },
-  { name: "South Korea", ips: 234345876, flag: SKoreaFlag },
+  { name: "United Kingdom", ips: 956262, flag: UkFlag },
+  { name: "Canada", ips: 588437, flag: CanadaFlag },
   { name: "Russia", ips: 234345876, flag: RussiaFlag },
-  { name: "United Kingdom", ips: 234345876, flag: EnglandFlag },
   { name: "Japan", ips: 234345876, flag: JapanFlag },
   { name: "Germany", ips: 864182, flag: GermanyFlag },
   { name: "Turkey", ips: 234345876, flag: TurkeyFlag },
-  { name: "Mexico", ips: 234345876, flag: MexicoFlag },
-  { name: "Iceland", ips: 234345876, flag: IcelandFlag },
+  { name: "Italy", ips: 696832, flag: ItalyFlag },
+  { name: "France", ips: 967890, flag: FranceFlag },
   { name: "Ireland", ips: 234345876, flag: IrelnadFlag },
   { name: "Greece", ips: 234345876, flag: GreeceFlag },
+  { name: "South Korea", ips: 234345876, flag: SKoreaFlag },
 ];
 
 const Locations = ({ className }: { className?: string }) => {
