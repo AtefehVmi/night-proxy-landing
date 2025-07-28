@@ -67,6 +67,15 @@ export default {
         13: ["13px", { lineHeight: "26px" }],
         40: ["40px", { lineHeight: "80px" }],
       },
+      keyframes: {
+        "spin-reverse": {
+          from: { transform: "rotate(360deg)" },
+          to: { transform: "rotate(0deg)" },
+        },
+      },
+      animation: {
+        "spin-reverse": "spin-reverse 10s linear infinite",
+      },
     },
   },
 

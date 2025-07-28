@@ -19,9 +19,9 @@ const Landing = () => {
       className="bg-backgroundMain"
       style={{
         backgroundImage:
-          "url('/img/ellipse6.svg'), url('/img/Stars.svg'), url('/img/MaskGroup.svg'), url('/img/ellipse5.svg'), url('/img/MaskGroup2.svg'), url('/img/MaskGroup1.svg'), url('/img/stars3.svg'), url('/img/stars4.svg'), url('/img/stars5.svg'), url('/img/stars6.svg')",
+          "url('/img/ellipse6.svg'), url('/img/Stars.svg'), url('/img/ellipse9.svg') , url('/img/ellipse5.svg'), url('/img/MaskGroup2.svg'), url('/img/MaskGroup1.svg'), url('/img/stars3.svg'), url('/img/stars4.svg'), url('/img/stars5.svg'), url('/img/stars6.svg')",
         backgroundPosition:
-          "center top, center top, center 474px, center 3912px, calc(50% - 88px) 1790px, calc(50% - 88px) 5469px, left 3545px, left 6235px, right 0 top 6975px",
+          "center top, center top, center 700px, center 3912px, calc(50% - 88px) 1790px, calc(50% - 88px) 5469px, left 3545px, left 6235px, right 0 top 6975px",
         backgroundRepeat:
           "no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat",
       }}
@@ -31,8 +31,8 @@ const Landing = () => {
       </CookiesProvider>
       <Navbar className={"2xl:px-[300px]"} />
       <div className={`container`}>
-        <Hero className={"mt-[60px] md:mt-[164px]"} />
-        <div className="mx-2 md:mx-20 xl:mx-[172px]">
+        <Hero className={"mt-[60px] md:mt-[164px] z-40"} />
+        <div className="mx-2 md:mx-20 xl:mx-[172px] z-0">
           <Statistics className={"mt-[60px] md:mt-[186px]"} />
         </div>
         <IntroProxy className={"mt-[150px] md:mt-[220px]"} />
