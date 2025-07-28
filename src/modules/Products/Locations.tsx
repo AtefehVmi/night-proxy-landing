@@ -14,13 +14,13 @@ import { cn } from "@/utils/cn";
 import Image from "next/image";
 
 const countries = [
-  { name: "United States", ips: 234345876, flag: USFlag },
+  { name: "United States", ips: 2316791, flag: USFlag },
   { name: "Sweden", ips: 234345876, flag: SwedenFlag },
   { name: "South Korea", ips: 234345876, flag: SKoreaFlag },
   { name: "Russia", ips: 234345876, flag: RussiaFlag },
-  { name: "England", ips: 234345876, flag: EnglandFlag },
+  { name: "United Kingdom", ips: 234345876, flag: EnglandFlag },
   { name: "Japan", ips: 234345876, flag: JapanFlag },
-  { name: "Germany", ips: 234345876, flag: GermanyFlag },
+  { name: "Germany", ips: 864182, flag: GermanyFlag },
   { name: "Turkey", ips: 234345876, flag: TurkeyFlag },
   { name: "Mexico", ips: 234345876, flag: MexicoFlag },
   { name: "Iceland", ips: 234345876, flag: IcelandFlag },
