@@ -41,19 +41,12 @@ const Statistics: React.FC<StatisticsProps> = ({ className }) => {
             <LocationImage className="absolute bottom-8 left-1 z-10" />
 
             <p className="z-20 font-montserrat text-sm md:text-[32px] leading-6 md:leading-[64px] text-white font-semibold">
-              +500
+              +195
             </p>
             <span className="z-20 font-montserrat text-xs md:text-lg leading-[32px] font-normal text-bodyGray">
               Locations
             </span>
           </div>
-          <p className="z-20 font-montserrat text-sm md:text-[32px] leading-6 md:leading-[64px] text-white font-semibold">
-            +195
-          </p>
-          <span className="z-20 font-montserrat text-xs md:text-lg leading-[32px] font-normal text-bodyGray">
-            Locations
-          </span>
-        </div>
 
           <span className="bg-backgroundMain text-transparent w-[1px] h-10 md:h-[70px]">
             |
