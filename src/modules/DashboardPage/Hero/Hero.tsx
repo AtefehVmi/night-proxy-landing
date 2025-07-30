@@ -7,7 +7,9 @@ interface HeroProps {
 
 const Hero: React.FC<HeroProps> = ({ className }) => {
   return (
-    <div className={`${className} flex flex-col items-center justify-center`}>
+    <div
+      className={`${className} relative flex flex-col items-center justify-center`}
+    >
       <div className="flex flex-col items-center">
         <div className="flex flex-col items-center justify-center">
           <h1
