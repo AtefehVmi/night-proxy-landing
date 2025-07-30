@@ -1,5 +1,4 @@
 import USFlag from "public/img/flags/united-states.svg?url";
-import RussiaFlag from "public/img/flags/russia.svg?url";
 import JapanFlag from "public/img/flags/japan.svg?url";
 import GermanyFlag from "public/img/flags/germany.svg?url";
 import TurkeyFlag from "public/img/flags/turkey.svg?url";
@@ -24,7 +23,6 @@ const countries = [
   { name: "Ireland", ips: 205109, flag: IrelnadFlag },
   { name: "Greece", ips: 259542, flag: GreeceFlag },
   { name: "Japan", ips: 487067, flag: JapanFlag },
-  { name: "Russia", ips: 487067, flag: JapanFlag },
 ];
 
 const Locations = ({

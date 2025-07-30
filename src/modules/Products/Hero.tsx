@@ -18,7 +18,6 @@ const Hero: React.FC<HeroProps> = ({
   heading,
   desc,
   image,
-  href,
   className,
 }) => {
   return (
