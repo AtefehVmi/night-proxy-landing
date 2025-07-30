@@ -31,7 +31,7 @@ const Landing = () => {
       </CookiesProvider>
       <Navbar className={"2xl:px-[300px]"} />
       <div className={`container`}>
-        <Hero className={"mt-[60px] md:mt-[164px] z-40"} />
+        <Hero className={"mt-[60px] md:mt-[164px] z-10"} />
         <div className="mx-2 md:mx-20 xl:mx-[172px] z-0">
           <Statistics className={"mt-[60px] md:mt-[186px]"} />
         </div>
