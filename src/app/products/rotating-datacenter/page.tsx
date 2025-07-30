@@ -1,6 +1,5 @@
 import Footer from "@/components/Footer/Footer";
 import Navbar from "@/components/Navbar/Navbar";
-import Comment from "@/modules/DashboardPage/Comment/Comment";
 import FAQ from "@/modules/DashboardPage/FAQ/FAQ";
 import Hero from "@/modules/Products/Hero";
 import Locations from "@/modules/Products/Locations";
@@ -55,7 +54,6 @@ const ResidentialPage = () => {
           className="mt-[220px]"
         />
 
-        <Comment className="mt-[242px]" />
         <FAQ className="mt-[239px] mb-[289px]" />
       </div>
 

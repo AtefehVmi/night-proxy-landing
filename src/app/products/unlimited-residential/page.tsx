@@ -1,6 +1,5 @@
 import Footer from "@/components/Footer/Footer";
 import Navbar from "@/components/Navbar/Navbar";
-import Comment from "@/modules/DashboardPage/Comment/Comment";
 import FAQ from "@/modules/DashboardPage/FAQ/FAQ";
 import Hero from "@/modules/Products/Hero";
 import Locations from "@/modules/Products/Locations";
