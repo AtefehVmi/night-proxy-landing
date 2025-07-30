@@ -16,16 +16,19 @@ const productItems = [
   {
     name: "Rotating Residential",
     href: "/products/rotating-residential",
+    description: "120M+ IPs accros 195 Countries",
     icon: RotatingResiIcon,
   },
   {
     name: "Static Residential",
     href: "/products/static-residential",
+    description: "Dedicated Unlimited Residential IPs",
     icon: StaticResiIcon,
   },
   {
     name: "Unlimited Residential",
     href: "/products/unlimited-residential",
+    description: "Geotargetting & Unlimited Residentials",
     icon: UnlimitedResiIcon,
   },
   {
@@ -118,7 +121,7 @@ const ProductsDropdown = ({ className }: { className?: string }) => {
                           {product.name}
                         </p>
                         <p className="text-xs text-gray_600">
-                          45+ Residential IPS in 120 Country
+                          {product.description ?? "45M+ IPS in 120 Country"}
                         </p>
                       </div>
                     </div>

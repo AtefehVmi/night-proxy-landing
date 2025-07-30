@@ -26,19 +26,19 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Rotating Datacenter Proxies:"
-          heading="with Limitless Datacenter Proxies."
-          desc="Datacenter proxies are known for their high-speed connections due to powerful data center infrastructure."
+          title="Rotating Datacenter Proxies"
+          heading="Unlimited Traffic & Premium IPs in 120+ Countries"
+          desc="Get access to unlimited traffic & high quality rotating datacenter IP pool across 120+ countries"
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
 
-        <Locations className="mt-[228px]" />
+        <Locations className="mt-48" />
         <WhatIsProxy
-          className="mt-[220px]"
+          className="mt-48"
           stats={{ country: 1000, users: 8, ips: 4 }}
           title="What is a Rotating Datacenter Proxy"
-          desc="Fast, non-residential IPs that change with every request — perfect for high-speed, scalable tasks like SEO, automation, and scraping."
+          desc="Rotating Datacenter proxies offer a new IP on each request, with the option of using one IP for longer durations. They also offer unlimited traffic and the highest speeds which makes them perfect across multiple use cases."
         />
 
         <PricingPackage
@@ -46,13 +46,11 @@ const ResidentialPage = () => {
           label="Pricing Package Rotating Datacenter"
           features={[
             "Unlimited traffic",
-            "Unlimited traffic",
+            "120+ Countries",
             "99.9% uptime",
-            "Premium ISP providers",
+            "Premium Datacenters",
             "SOCKS5 supported",
-            "Dedicated",
-            "Dedicated",
-            "API access",
+            "Sticky Sessions",
           ]}
           className="mt-[220px]"
         />

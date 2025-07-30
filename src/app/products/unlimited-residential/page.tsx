@@ -26,19 +26,19 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Unlimited Residential Proxies:"
-          heading="Say Goodbye to Blocks and Restrictions."
-          desc="Perfect for market research, ad testing, and social media management — go undetected every time."
+          title="Unlimited Residential"
+          heading="Unlimited Traffic Paired With Geolocation Targetting"
+          desc="Get everything you need from a residential proxy: unlimited traffic, geolocation targetting and sticky sessions!"
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
 
-        <Locations className="mt-[228px]" />
+        <Locations className="mt-48" />
         <WhatIsProxy
-          className="mt-[220px]"
+          className="mt-48"
           stats={{ country: 1000, users: 8, ips: 4 }}
-          title="What is a Unlimited Residential Proxy"
-          desc="Residential IPs with no bandwidth limits — ideal for large-scale scraping, data collection, and high-traffic tasks without restrictions."
+          title="What is Unlimited Residential Proxy"
+          desc="Unlimited Residential Proxies have no traffic cap and can rotate between a large pool of IPs among multiple countries. CoreProxy offers sticky sessions on unlimited proxies which makes them great for all types of usecases."
         />
 
         <PricingPackage
@@ -46,19 +46,16 @@ const ResidentialPage = () => {
           label="Pricing Package Unlimited Residential"
           features={[
             "Unlimited traffic",
-            "Unlimited traffic",
+            "Geolocation Enabled",
             "99.9% uptime",
-            "Premium ISP providers",
+            "Sticky Sessions",
             "SOCKS5 supported",
-            "Dedicated",
-            "Dedicated",
-            "API access",
+            "Premium IPs",
           ]}
-          className="mt-[220px]"
+          className="mt-48"
         />
 
-        <Comment className="mt-[242px]" />
-        <FAQ className="mt-[239px] mb-[289px]" />
+        <FAQ className="mt-48 mb-48" />
       </div>
 
       <div className={`footer`}>

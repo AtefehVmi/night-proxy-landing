@@ -55,7 +55,6 @@ const ResidentialPage = () => {
           className="mt-[220px]"
         />
 
-        <Comment className="mt-[242px]" />
         <FAQ className="mt-[239px] mb-[289px]" />
       </div>
 

@@ -53,7 +53,7 @@ const Hero: React.FC<HeroProps> = ({
             {desc}
           </p>
 
-          <Link href={href} className="flex w-fit">
+          <Link href={"https://dashboard.coreproxy.io"} className="flex w-fit">
             <Button className="mt-30" variant="primary">
               Get Started Now
             </Button>

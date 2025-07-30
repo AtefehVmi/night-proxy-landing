@@ -26,9 +26,9 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Static datacenter Proxies:"
-          heading="with Limitless Datacenter Proxies."
-          desc="Datacenter proxies are known for their high-speed connections due to powerful data center infrastructure."
+          title="Static datacenter Proxies"
+          heading="Premium IPs & nlimited Traffic Across 56 Countries"
+          desc="Get access to high speed, unlimited traffic and high quality datacenter IPs across 56 countries"
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
@@ -38,7 +38,7 @@ const ResidentialPage = () => {
           className="mt-[220px]"
           stats={{ country: 1000, users: 8, ips: 4 }}
           title="What is a Static Datacenter Proxy"
-          desc="Dedicated, stable IPs from powerful datacenters — ideal for consistent connections, account management, and low-latency automation."
+          desc="Datacenter proxies offer dedicated IPs from premium datacenter accross 56 countries. They have unlimited traffic and high speeds, giving you more out of each reqeust. They are perfect for usecases that require dedicated IP & unlimited traffic."
         />
 
         <PricingPackage
@@ -46,13 +46,11 @@ const ResidentialPage = () => {
           label="Pricing Package Static Datacenter "
           features={[
             "Unlimited traffic",
-            "Unlimited traffic",
+            "56 Countries",
+            "Dedicated IP",
             "99.9% uptime",
-            "Premium ISP providers",
+            "Premium Datacenters",
             "SOCKS5 supported",
-            "Dedicated",
-            "Dedicated",
-            "API access",
           ]}
           className="mt-[220px]"
         />

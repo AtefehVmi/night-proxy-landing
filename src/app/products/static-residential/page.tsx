@@ -26,38 +26,39 @@ const ResidentialPage = () => {
       <div className={`container`}>
         <Hero
           image={HeroImage}
-          title="Static Residential Proxies:"
-          heading="Say Goodbye to Blocks and Restrictions."
-          desc="Perfect for market research, ad testing, and social media management — go undetected every time."
+          title="Static Residential Proxies"
+          heading="Get Everything You Need From a Static Residential Proxy"
+          desc="Real ISP IPs with unlimited traffic, geolocation targetting, dedicated residential IP, highly reliable uptimes and fast speeds!"
           href=""
           className={"mt-[60px] md:mt-[164px]"}
         />
 
-        <Locations className="mt-[228px]" />
+        <Locations
+          title="Purchase From 31+ Available Countries"
+          description="Get a dedicated residential IP from one of 31+ available countries among more than a million available IPs"
+          className="mt-[228px]"
+        />
         <WhatIsProxy
           className="mt-[220px]"
-          stats={{ country: 1000, users: 8, ips: 4 }}
+          stats={{ country: 31, users: 8, ips: 1 }}
           title="What is a Static Residential Proxy"
-          desc="Sticky residential IPs from real devices, ideal for long sessions, account management, and stable connections without rotation."
+          desc="Static Residential Proxy offers dedicated residential IPs which is perfect for when you need to use a single IP from a specific location (for example, gaming) or you need high speeds and unlimited traffic usage."
         />
 
         <PricingPackage
           name="static_residential"
-          label="Pricing Package Static Residential"
+          label="Static Residential Pricing"
           features={[
             "Unlimited traffic",
-            "Unlimited traffic",
+            "Dedicated IP",
+            "31+ Countries",
             "99.9% uptime",
             "Premium ISP providers",
             "SOCKS5 supported",
-            "Dedicated",
-            "Dedicated",
-            "API access",
           ]}
           className="mt-[220px]"
         />
 
-        <Comment className="mt-[242px]" />
         <FAQ className="mt-[239px] mb-[289px]" />
       </div>
 
