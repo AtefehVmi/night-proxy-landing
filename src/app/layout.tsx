@@ -2,6 +2,7 @@ import ClientCookiesProvider from "@/components/ClientCookiesProvider";
 import { ScreenProvider } from "@/contexts/ScreenContext";
 import "@/styles/globals.css";
 import { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
@@ -41,6 +42,13 @@ export default function RootLayout({
         <Suspense>
           <ClientCookiesProvider>
             <ScreenProvider>{children}</ScreenProvider>
+            <Script
+              id="crisp-widget"
+              strategy="afterInteractive"
+              dangerouslySetInnerHTML={{
+                __html: `window.$crisp=[];window.CRISP_WEBSITE_ID="1a82c043-bcbe-4ec9-b975-4172e5e27828";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();`,
+              }}
+            />
           </ClientCookiesProvider>
         </Suspense>
       </body>
