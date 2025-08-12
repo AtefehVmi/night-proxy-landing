@@ -1,9 +1,16 @@
 import { cn } from "@/utils/cn";
 import Image from "next/image";
-import HackcheckImage from "public/img/blog/newest-blog.png";
-import UserImage from "public/img/blog/user.png";
 
-const NewestBlog = ({ className }: { className?: string }) => {
+type Props = {
+  blog?: any;
+  className?: string;
+};
+
+const blog: any = {};
+
+const NewestBlog = ({ className }: Props) => {
+  if (!blog || Object.keys(blog).length === 0) return null;
+
   return (
     <div className={cn("max-w-[1320px] mx-auto", className)}>
       <div className="flex flex-col lg:flex-row items-center gap-7">
@@ -11,7 +18,7 @@ const NewestBlog = ({ className }: { className?: string }) => {
           className="flex-1"
           quality={100}
           priority
-          src={HackcheckImage}
+          src={blog.image}
           alt=""
         />
 
@@ -21,26 +28,24 @@ const NewestBlog = ({ className }: { className?: string }) => {
           </div>
 
           <p className="mt-2.5 text-white font-semibold text-base md:text-xl lg:text-32">
-            Sneaker proxies: 5 main benefits you need to know about
+            {blog.title}
           </p>
           <p className="text-bodyGray text-sm md:text-base leading-8">
-            Brand sneaker shoes are valuable because they are limited and give
-            you the feeling of uniqueness. However, this very quality makes them
-            so hard to...
+            {blog.desc}
           </p>
           <div className="flex items-center gap-2 mt-4">
-            <Image src={UserImage} alt="" />
+            <Image src={blog.authorImage} alt="" />
             <div>
               <div className="flex items-center gap-2">
                 <p className="text-bodyGray text-xs md:text-sm leading-7">
                   BY :
                 </p>
                 <p className="text-white text-sm md:text-base leading-8">
-                   Jennifer R.
+                   {blog.author}
                 </p>
               </div>
               <p className="text-white text-sm md:text-base leading-8">
-                Just now
+                {blog.date}
               </p>
             </div>
           </div>
