@@ -5,6 +5,10 @@ import { cn } from "@/utils/cn";
 const posts: any = [];
 
 const RelatedArticles = ({ className }: { className?: string }) => {
+  if (!posts || posts.length === 0) {
+    return null;
+  }
+
   return (
     <div className={cn("max-w-[1320px] mx-auto", className)}>
       <p className="text-white font-semibold text-2xl leading-10">

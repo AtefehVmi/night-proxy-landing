@@ -4,105 +4,10 @@ import InputFiled from "@/components/InputFiled/InputFiled";
 import { cn } from "@/utils/cn";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState, useEffect } from "react";
-import FirstBlogImage from "public/img/blog/blog-shield.png";
-import SecondBlogImage from "public/img/blog/blog-cart.png";
-import ThirdBlogImage from "public/img/blog/blog-lock.png";
-import UserImage from "public/img/blog/user.png";
 import BlogPost from "./BlogPost";
 import Pagination from "@/components/Pagination/Pagination";
 
-const posts = [
-  {
-    title: "Finding the Best Browser for 2025",
-    desc: "Modern browsers go beyond simply loading websites. They also prioritize privacy, speed, and customization. In this article, we will examine what distinguishes the top browsers.",
-    image: FirstBlogImage,
-    userImage: UserImage,
-    tag: "Updates",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "0",
-  },
-  {
-    title: "Configuring DataImpulse proxies in C# and .NET",
-    desc: "Every online activity leaves a trace behind; sometimes, it may endanger your safety or prevent you from scraping the web. Proxies help you get under...",
-    image: SecondBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "1",
-  },
-  {
-    title: "Finding the Best Browser for 2025",
-    desc: "Modern browsers go beyond simply loading websites. They also prioritize privacy, speed, and customization. In this article, we will examine what distinguishes the top browsers.",
-    image: ThirdBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "2",
-  },
-  {
-    title: "Finding the Best Browser for 2025",
-    desc: "Modern browsers go beyond simply loading websites. They also prioritize privacy, speed, and customization. In this article, we will examine what distinguishes the top browsers.",
-    image: FirstBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "3",
-  },
-  {
-    title: "Configuring DataImpulse proxies in C# and .NET",
-    desc: "Every online activity leaves a trace behind; sometimes, it may endanger your safety or prevent you from scraping the web. Proxies help you get under...",
-    image: SecondBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "4",
-  },
-  {
-    title: "Finding the Best Browser for 2025",
-    desc: "Modern browsers go beyond simply loading websites. They also prioritize privacy, speed, and customization. In this article, we will examine what distinguishes the top browsers.",
-    image: ThirdBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "5",
-  },
-  {
-    title: "Finding the Best Browser for 2025",
-    desc: "Modern browsers go beyond simply loading websites. They also prioritize privacy, speed, and customization. In this article, we will examine what distinguishes the top browsers.",
-    image: FirstBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "6",
-  },
-  {
-    title: "Configuring DataImpulse proxies in C# and .NET",
-    desc: "Every online activity leaves a trace behind; sometimes, it may endanger your safety or prevent you from scraping the web. Proxies help you get under...",
-    image: SecondBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "7",
-  },
-  {
-    title: "Finding the Best Browser for 2025",
-    desc: "Modern browsers go beyond simply loading websites. They also prioritize privacy, speed, and customization. In this article, we will examine what distinguishes the top browsers.",
-    image: ThirdBlogImage,
-    userImage: UserImage,
-    tag: "the newest",
-    date: "Just now",
-    author: " Jennifer R.",
-    slug: "8",
-  },
-];
+const posts: any = [];
 
 const categories = [
   "All Categories",
@@ -127,7 +32,7 @@ const ResultsPage = ({ className }: { className?: string }) => {
     setSearch(searchQuery);
   }, [searchQuery]);
 
-  const filteredPosts = posts.filter((post) => {
+  const filteredPosts = posts?.filter((post: any) => {
     const query = searchQuery.toLowerCase();
     const matchesSearch =
       post.title.toLowerCase().includes(query) ||
@@ -224,30 +129,36 @@ const ResultsPage = ({ className }: { className?: string }) => {
         })}
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-[100px]">
-        {paginatedPosts.map((post, index) => (
-          <BlogPost
-            slug={post.slug}
-            key={index}
-            title={post.title}
-            desc={post.desc}
-            date={post.date}
-            image={post.image}
-            userImage={post.userImage}
-            author={post.author}
-            tag={post.tag}
-          />
-        ))}
-      </div>
-
-      <div className="mt-20">
-        <Pagination
-          limit={limit}
-          offset={offset}
-          totalCount={filteredPosts.length}
-          isDataAvailable={offset + limit < filteredPosts.length}
-        />
-      </div>
+      {!posts || posts.length === 0 ? (
+        <></>
+      ) : (
+        <>
+          {" "}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-[100px]">
+            {paginatedPosts.map((post: any, index: number) => (
+              <BlogPost
+                slug={post.slug}
+                key={index}
+                title={post.title}
+                desc={post.desc}
+                date={post.date}
+                image={post.image}
+                userImage={post.userImage}
+                author={post.author}
+                tag={post.tag}
+              />
+            ))}
+          </div>
+          <div className="mt-20">
+            <Pagination
+              limit={limit}
+              offset={offset}
+              totalCount={filteredPosts.length}
+              isDataAvailable={offset + limit < filteredPosts.length}
+            />
+          </div>
+        </>
+      )}
     </div>
   );
 };
