@@ -122,12 +122,12 @@ const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
       </div>
 
       <div className="flex flex-col items-center gap-3">
-        <Link href="https://dashboard.coreproxy.io" className="w-full">
+        <Link href="/" className="w-full">
           <Button className="w-full" variant="tertiary">
             Login
           </Button>
         </Link>
-        <Link href="https://dashboard.coreproxy.io" className="w-full">
+        <Link href="/" className="w-full">
           <Button variant="primary" className="w-full">
             Buy Now
           </Button>

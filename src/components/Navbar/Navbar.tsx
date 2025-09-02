@@ -36,7 +36,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
       )}
     >
       <Link href="/">
-        <Image src={FullLogo} width={187} quality={95} alt="CoreProxy" />
+        <Image src={FullLogo} width={187} quality={95} alt="" />
       </Link>
 
       <ul className="flex gap-4 lg:gap-8 font-normal text-sm lg:text-base leading-6 lg:leading-8 font-montserrat">
@@ -87,10 +87,10 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
       </ul>
 
       <div className="flex gap-1">
-        <Link href={"https://dashboard.coreproxy.io"}>
+        <Link href={"/"}>
           <Button variant="tertiary">Login</Button>
         </Link>
-        <Link href={"https://dashboard.coreproxy.io"}>
+        <Link href={"/"}>
           <Button variant="primary">Buy Now</Button>
         </Link>
       </div>
@@ -104,7 +104,7 @@ const Navbar: React.FC<NavbarProps> = ({ className }) => {
       )}
     >
       <Link href={"/"}>
-        <Image src={FullLogo} width={130} quality={95} alt="CoreProxy" />
+        <Image src={FullLogo} width={130} quality={95} alt="" />
       </Link>
 
       {openMenu && (

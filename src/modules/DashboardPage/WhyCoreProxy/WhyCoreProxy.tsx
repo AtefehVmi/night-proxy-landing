@@ -28,7 +28,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
     <div className={`${className}`}>
       <div className="flex flex-col items-center justify-center gap-4">
         <p className="text-white font-montserrat font-semibold text-sm md:text-[25px] lg:text-[32px] leading-5 md:leading-[64px]">
-          Why Choose CoreProxy?
+          Why Choose Proxy?
         </p>
         <p className="font-montserrat text-bodyGray font-normal text-xs md:text-sm lg:text-base leading-[32px]">
           Affordable, reliable, and fast proxy provider
@@ -57,7 +57,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
                   Variety of Proxies
                 </p>
               </div>
-              <Link href={"https://dashboard.coreproxy.io"}>
+              <Link href={"/"}>
                 <Button variant={"secondary"}>Buy Now</Button>
               </Link>
             </div>
@@ -109,7 +109,7 @@ const WhyCoreProxy: React.FC<WhyCoreProxyProps> = ({ className }) => {
                   Pay With Multiple Cryptocurrencies
                 </p>
               </div>
-              <Link href={"https://dashboard.coreproxy.io"}>
+              <Link href={"/"}>
                 <Button variant={"secondary"}>Go to Dashboard</Button>
               </Link>
             </div>

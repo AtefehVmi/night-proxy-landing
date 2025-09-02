@@ -17,7 +17,7 @@ const ProxyCard: React.FC<ProxyCardsProps> = (props) => {
   const { icon, title, children, price, unit } = props;
   return (
     <Link
-      href={"https://dashboard.coreproxy.io"}
+      href={"/"}
       className={cn(
         "group overflow-hidden relative rounded-xl p-6 bg-background1",
         "hover:shadow-cart cursor-pointer transition duration-500"

@@ -39,7 +39,7 @@ const PricingCard: React.FC<PricingCardsProps> = (props) => {
           </div>
         </div>
         {isActive && (
-          <Link href={"https://dashboard.coreproxy.io"}>
+          <Link href={"/"}>
             <Button variant={"primarySmall"}>
               <ArrowUpIcon />
             </Button>

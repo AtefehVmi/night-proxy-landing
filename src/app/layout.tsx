@@ -6,11 +6,11 @@ import Script from "next/script";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "CoreProxy | High Quality Residential, Affordable Pricings",
+  title: "Proxy | High Quality Residential, Affordable Pricings",
   description:
     "130M+ IPs across 195+ Countries with 6 different types of proxies to cover all your needs. Scrape away without restrictions.",
   openGraph: {
-    title: "CoreProxy | High Quality Residential, Affordable Pricings",
+    title: "Proxy | High Quality Residential, Affordable Pricings",
     description:
       "130M+ IPs across 195+ Countries with 6 different types of proxies to cover all your needs. Scrape away without restrictions.",
   },

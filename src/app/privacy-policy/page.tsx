@@ -6,7 +6,7 @@ const privacyPolicy = [
   {
     title: "Introduction",
     content:
-      "CoreProxy is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your information.",
+      "Proxy is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your information.",
   },
   {
     title: "Information We Collect",
@@ -96,7 +96,7 @@ const privacyPolicy = [
   {
     title: "Contact Us",
     content:
-      "If you have any questions about this Privacy Policy, please contact us at privacy@coreproxy.io.",
+      "If you have any questions about this Privacy Policy, please contact us at privacy@Proxy.io.",
   },
 ];
 

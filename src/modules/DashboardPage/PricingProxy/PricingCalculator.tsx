@@ -321,7 +321,7 @@ const PricingCalculator = ({
               </div>
             ))}
           </div>
-          <Link href={"https://dashboard.coreproxy.io"} className="w-full">
+          <Link href={"/"} className="w-full">
             <Button variant={"primary"} fullWidth={true}>
               Buy Now
             </Button>

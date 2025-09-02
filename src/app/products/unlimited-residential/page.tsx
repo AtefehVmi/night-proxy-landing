@@ -37,7 +37,7 @@ const ResidentialPage = () => {
           className="mt-48"
           stats={{ country: 1000, users: 8, ips: 4 }}
           title="What is Unlimited Residential Proxy"
-          desc="Unlimited Residential Proxies have no traffic cap and can rotate between a large pool of IPs among multiple countries. CoreProxy offers sticky sessions on unlimited proxies which makes them great for all types of usecases."
+          desc="Unlimited Residential Proxies have no traffic cap and can rotate between a large pool of IPs among multiple countries. Proxy offers sticky sessions on unlimited proxies which makes them great for all types of usecases."
         />
 
         <PricingPackage
